@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-01",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Anthropic delays training its next model",
+   "t": "Anthropic delayed pretraining its next model by at least six weeks. It says it needs time to improve security and alignment.",
+   "w": "Anthropic also paused some new model launches.",
+   "src": {
+    "name": "Dario Amodei",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Next model training delayed at least six weeks, November to January",
+     "quote": "We therefore delayed the pretraining of our next model by at least six weeks, from November to January",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "text": "TechCrunch reports the same delay",
+     "quote": "delayed the pre-training of its next model by at least six weeks, from November to January",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+     "text": "Reason is security and alignment time",
+     "quote": "in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
+     "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921"
+    },
+    {
+     "text": "Some model launches pushed back",
+     "quote": "we recently paused the general release of new frontier models (pushing back some model launches)",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "RULES",
+   "h": "OpenAI wants limits on superintelligence",
+   "t": "OpenAI leaders say people should stay in control of AI. They propose limits on how smart it gets compared with people.",
+   "w": "These are proposals, not rules. TechCrunch says the post proposes no enforcement.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "OpenAI says people must stay in control",
+     "quote": "Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future.",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "text": "First principle: evolving limits on superintelligence",
+     "quote": "First, there should be evolving limits on how smart superintelligence becomes relative to people.",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "text": "TechCrunch says no enforcement is proposed",
+     "quote": "Unlike Amodei, Altman and Brockman don’t propose any mechanisms to enforce the limits they describe.",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "PRIVACY",
+   "h": "Google adds an AI training opt-out",
+   "t": "You can keep Search history and opt out of AI training. It covers future activity in Search services.",
+   "w": "The new setting rolls out worldwide over the coming months.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Google decouples search history from AI training",
+     "quote": "On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training.",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+     "text": "New setting covers future activity",
+     "quote": "you can keep your Search Services History on and opt out of having your future activity in Search services",
+     "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953"
+    },
+    {
+     "text": "Rolling out globally over coming months",
+     "quote": "The new setting will roll out globally over the coming months",
+     "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953"
+    }
+   ]
+  }
+ ],
+ "fun": {
+  "graveyard": "Nothing retired today. The graveyard is quiet.",
+  "weather": "Calm skies. A few big essays, no storms.",
+  "horoscope": "Today you wait patiently. Good things take time.",
+  "word": {
+   "term": "Pretraining",
+   "def": "The first big stage of training an AI language model."
+  }
+ }
+}
