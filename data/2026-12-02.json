@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-02",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "Amazon releases its first open-weight AI model",
+   "t": "Amazon launched Ergo, an AI model for real work. Its weights are fully open.",
+   "w": "Amazon says the model has fully open weights.",
+   "more": "Ergo is a 1.1 trillion-parameter model made for long tasks. Amazon built it for real-world work. TechCrunch says it was designed for a US-made option.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Amazon introduced Ergo, an agentic reasoning model for real-world work",
+     "quote": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "text": "Ergo is a 1.1 trillion-parameter model designed for long-horizon tasks",
+     "quote": "Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+     "text": "Amazon's first open-weight model addresses the need for a US-made model",
+     "quote": "Amazon designed its first open-weight model to address the need for a U.S.-made model",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+     "text": "Amazon is releasing Ergo as a fully open-weights model",
+     "quote": "We’re also excited to be releasing Ergo as a fully open-weights model.",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    }
+   ]
+  },
+  {
+   "icon": "bag",
+   "tag": "CLOUD",
+   "h": "OpenAI and Amazon team up on engineering",
+   "t": "OpenAI and AWS will jointly staff engineering help. Each eligible customer can get $50,000 in credits.",
+   "w": "Two big tech firms are working more closely.",
+   "more": "The credits are for qualifying Daybreak models on Amazon Bedrock. OpenAI says its models grew faster than any other provider on Bedrock. That is OpenAI's own claim.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "AWS and OpenAI jointly staff and deliver forward deployed engineering",
+     "quote": "AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+     "text": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock",
+     "quote": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+     "text": "OpenAI says its models grew faster than any other provider on Bedrock",
+     "quote": "In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "SCIENCE",
+   "h": "Google shares an AI that predicts cell reactions",
+   "t": "Google DeepMind introduced CellGemma, an open model. It predicts how human cells react to treatments.",
+   "w": "It is a new open tool for cell research.",
+   "more": "CellGemma was trained on more than 564 million cell states. Google says it predicts how cells react. Its page says the work identified candidate drugs.",
+   "src": {
+    "name": "Google DeepMind",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "CellGemma is a new open model that predicts how human cells respond to treatments",
+     "quote": "Our new open model predicts how human cells respond to candidate treatments.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "text": "It was trained on more than 564 million cell states",
+     "quote": "Trained on more than 564 million cell states, CellGemma predicts how cells react",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "text": "Google says it captures nearly 50% more true biological signal than a simple average",
+     "quote": "CellGemma captures nearly 50% more true biological signal than a simple statistical average",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "text": "This work identified candidate drugs that sensitize resistant tumor cells to CAR T immunotherapy",
+     "quote": "This work identified candidate drugs that sensitize previously resistant tumor cells to human CAR T immunotherapy.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "TRENDING ON GITHUB",
+   "h": "Superpowers is trending on GitHub",
+   "t": "Superpowers is a skills framework for coding agents. Its page calls it a software development methodology.",
+   "w": "It is a method for working with coding agents.",
+   "more": "Its page calls it a complete methodology for coding agents. It is a skills framework.",
+   "src": {
+    "name": "GitHub",
+    "url": "https://github.com/obra/superpowers"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "Superpowers is an agentic skills framework and software development methodology",
+     "quote": "An agentic skills framework & software development methodology that works.",
+     "url": "https://github.com/obra/superpowers"
+    },
+    {
+     "text": "Its README calls it a complete methodology for coding agents",
+     "quote": "Superpowers is a complete software development methodology for your coding agents",
+     "url": "https://github.com/obra/superpowers"
+    }
+   ]
+  },
+  {
+   "icon": "chip",
+   "tag": "TRENDING ON GITHUB",
+   "h": "MiniMind says you can train your own AI",
+   "t": "MiniMind is a language model project on GitHub. Its page says you can train your own.",
+   "w": "You may be able to train a small AI yourself.",
+   "more": "Its page says you train the model from scratch. The page calls the model 64M in size. We have not tested it.",
+   "src": {
+    "name": "GitHub",
+    "url": "https://github.com/jingyaogong/minimind"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "MiniMind's page says to train your own LLM from scratch",
+     "quote": "Train your own 64M LLM from scratch in 2 hours.",
+     "url": "https://github.com/jingyaogong/minimind"
+    }
+   ]
+  }
+ ]
+}
