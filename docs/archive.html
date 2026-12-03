@@ -83,6 +83,8 @@ ${nav()}
 }
 function archive(){document.title='The Daily Token, archive';document.getElementById('app').innerHTML=`<div class="top"><span>Archive</span><span>${D.archive.length} issues</span><span>Free</span></div><h1>The Daily Token</h1><div class="nav"><a href="index.html">Today</a></div><div class="arc">${D.archive.map(a=>`<a href="${esc(a.date)}.html"><b>${esc(fmt(a.date))}</b> ${esc(a.h)}</a>`).join('')}</div>`}
 D.archive?archive():issue();
+// a cached copy (bookmark, home-screen icon) fetches the live page and swaps itself if the data changed
+fetch(location.href,{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/);if(m&&m[1]!==document.getElementById('data').textContent){document.open();document.write(t);document.close()}}).catch(()=>{});
 </script>
 </body>
 </html>
