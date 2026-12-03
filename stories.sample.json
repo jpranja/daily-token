@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-02",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "A new AI model is here",
+   "t": "A big lab released a new AI. It is better at hard questions. It also makes up fewer facts.",
+   "w": "Your tools may get smarter soon.",
+   "src": {
+    "name": "Example News",
+    "url": "https://openai.com/index/sample-0"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "A new AI model is here",
+     "quote": "The model scores higher on hard reasoning tests than before.",
+     "url": "https://openai.com/index/sample-0"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "chip",
+   "tag": "CHIPS",
+   "h": "AI chips are still scarce",
+   "t": "Chips are hard to buy. Prices went up again.",
+   "w": "New apps may cost more.",
+   "src": {
+    "name": "Example News",
+    "url": "https://example.com/chips"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "AI chips are still scarce",
+     "quote": "Chip supply stays tight and prices rose again this quarter.",
+     "url": "https://example.com/chips"
+    },
+    {
+     "text": "Prices rose",
+     "quote": "Prices rose again for the major chip makers.",
+     "url": "https://example.org/chip-prices"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "bag",
+   "tag": "MONEY",
+   "h": "A young AI startup gets funded",
+   "t": "Investors gave it a lot of money. It builds helpers for coders.",
+   "w": "More coding helpers are coming.",
+   "src": {
+    "name": "Example News",
+    "url": "https://openai.com/index/sample-2"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "A young AI startup gets funded",
+     "quote": "The startup raised a large round to build tools for developers.",
+     "url": "https://openai.com/index/sample-2"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "shield",
+   "tag": "RULES",
+   "h": "Lawmakers talk about AI rules",
+   "t": "They met about AI safety. No rules were agreed yet.",
+   "w": "Rules could change what apps can do.",
+   "src": {
+    "name": "Example News",
+    "url": "https://openai.com/index/sample-3"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Lawmakers talk about AI rules",
+     "quote": "Officials met to discuss AI safety but agreed no new rules.",
+     "url": "https://openai.com/index/sample-3"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "rocket",
+   "tag": "LAUNCH",
+   "h": "A chat app adds voice for all",
+   "t": "Everyone can now talk to it. It is free.",
+   "w": "You can talk instead of type.",
+   "src": {
+    "name": "Example News",
+    "url": "https://openai.com/index/sample-4"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "A chat app adds voice for all",
+     "quote": "Voice chat is now available to all users at no cost.",
+     "url": "https://openai.com/index/sample-4"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "gear",
+   "tag": "TRENDING ON GITHUB",
+   "h": "A tiny helper repo is blowing up",
+   "t": "Coders are starring a tool that tidies messy prompts. It is free to use.",
+   "w": "Free tools like this may reach your apps soon.",
+   "src": {
+    "name": "GitHub",
+    "url": "https://github.com/example/prompt-tidy"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "The repo tidies prompts",
+     "quote": "A small free tool that cleans up messy prompts for any model.",
+     "url": "https://github.com/example/prompt-tidy"
+    }
+   ],
+   "more": "It is a sample story for tests. The model scores higher on hard reasoning tests than before. Nothing here is real."
+  },
+  {
+   "icon": "flask",
+   "tag": "PROMPT OF THE DAY",
+   "h": "A viral prompt makes models explain simply",
+   "t": "A post on X says one short line makes answers plain. Nobody checked it.",
+   "w": "Try it, but do not trust it blindly.",
+   "src": {
+    "name": "A post on X",
+    "url": "https://x.com/example/status/sample"
+   },
+   "level": "unchecked",
+   "more": "A post on X shows the line. Nobody has tested it. Treat it as a rumour."
+  }
+ ]
+}
