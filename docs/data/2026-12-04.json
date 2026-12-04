@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-04",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "ChatGPT Plus is getting OpenAI's Dots agent",
+   "t": "Reporting says Dots is coming to ChatGPT Plus users. OpenAI says Dots work on their own cloud computer.",
+   "w": "Plus users may soon hand off chores to an AI helper.",
+   "more": "Dots is an agent from OpenAI. OpenAI says it uses its own browser and the apps you connect. Plus users will be able to use it. Check its work before you rely on it.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "ChatGPT Plus subscribers can use OpenAI's Dots agent",
+     "quote": "subscribers to ChatGPT Plus will be able to use its Dots agent",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+     "text": "OpenAI says Dots use their own cloud computer and browser",
+     "quote": "Dots can do nearly anything using their own cloud computer, their own browser, and the apps you’ve connected.",
+     "url": "https://openai.com/index/introducing-dots/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "BUSINESS AI",
+   "h": "Claude is coming to company data centers",
+   "t": "AWS and Anthropic will let firms run Claude on their own servers. This is a first for Anthropic.",
+   "w": "Regulated firms that keep data in-house may get to use Claude.",
+   "more": "Claude is set to be installed in a company's own data centers. The setup uses special Amazon hardware called Nitro v7. Reports say it keeps company data from AWS and Anthropic.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Enterprise customers can run Claude in their own data centers",
+     "quote": "enterprise customers will be able to run Claude in their own data centers for the first time.",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+     "text": "AWS and Anthropic enable Claude in company data centres, a first for Anthropic",
+     "quote": "This is the first time Anthropic has allowed Claude to be installed on internal corporate infrastructure, or on premises.",
+     "url": "https://www.digitaltoday.co.kr/en/view/133441/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance"
+    },
+    {
+     "text": "Nitro v7 hardware keeps data from AWS and Anthropic",
+     "quote": "enterprise data such as prompts, responses and uploaded files cannot be seen by AWS or Anthropic.",
+     "url": "https://www.digitaltoday.co.kr/en/view/133441/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance"
+    },
+    {
+     "text": "The systems rely on Amazon hardware called Nitro v7",
+     "quote": "These systems rely on a new version of some of Amazon’s homegrown hardware called Nitro v7.",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    }
+   ]
+  },
+  {
+   "icon": "bag",
+   "tag": "PROMPT OF THE DAY",
+   "h": "A prompt said to put Claude in flow",
+   "t": "A post on X suggests a role-play prompt for Claude. It has not been checked.",
+   "w": "A small change in wording may change how an AI answers.",
+   "more": "A post says to ask Claude to act like a focused you. This is one person's claim. Results may differ for you.",
+   "src": {
+    "name": "X (notch)",
+    "url": "https://x.com/notch/status/2128009073203597579"
+   },
+   "level": "unchecked"
+  }
+ ]
+}
