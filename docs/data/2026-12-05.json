@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-05",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Tech giants back quantum-safe security upgrade",
+   "t": "Several big tech firms issued a joint statement. They urge a fast move to new security codes.",
+   "w": "It is about keeping private online data safe in the future.",
+   "more": "The statement comes from Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others. It backs US government guidance on new security codes. The firms say they are helping organizations and governments make the change. They want it done as soon as possible.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Firms back US guidance to move to new quantum-safe standards fast",
+     "quote": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "text": "The firms say they are helping organizations and governments",
+     "quote": "We are working to support organizations and governments in implementing this change across the internet.",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+     "text": "OpenAI published the same joint statement",
+     "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "PRODUCT",
+   "h": "ChatGPT Plus now includes dots assistants",
+   "t": "OpenAI is bringing dots to ChatGPT Plus worldwide. Dots are proactive personal assistants.",
+   "w": "Paying users get an assistant that keeps working on tasks over time.",
+   "more": "Dots now work on Plus, Pro, Business Standard and Business Premium plans. They also reach Europe's economic area, the UK and Switzerland. On ChatGPT Enterprise, dots are on by default. OpenAI says dots learn what matters to you.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Dots come to ChatGPT Plus worldwide and more regions",
+     "quote": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "text": "Dots are proactive assistants for ongoing work",
+     "quote": "Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities.",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "text": "Which plans get dots",
+     "quote": "Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "text": "Dots learn what matters to the user",
+     "quote": "They learn what matters to you, get things done your way, and find ways to help before you ask.",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    }
+   ]
+  },
+  {
+   "icon": "bag",
+   "tag": "BUSINESS",
+   "h": "OpenAI and Salesforce deepen their partnership",
+   "t": "Salesforce workflows are coming to ChatGPT. Salesforce staff will get ChatGPT Enterprise and Codex.",
+   "w": "Work tools you already use may gain built-in AI helpers.",
+   "more": "A Salesforce plugin for ChatGPT is now in beta. Teams can talk through customer details by voice. They can hand ongoing work to dots. Salesforce will also build more products with OpenAI models.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Partnership expands to bring workflows into ChatGPT and power Salesforce products",
+     "quote": "We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models.",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    },
+    {
+     "text": "Salesforce will give its staff ChatGPT Enterprise and Codex",
+     "quote": "Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    },
+    {
+     "text": "Plugin is in beta; voice and dots",
+     "quote": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents.",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SECURITY",
+   "h": "OpenAI expands cyber-defense work with Amazon",
+   "t": "OpenAI cyber models are coming to Amazon's cloud. It offers up to $25 million in credits.",
+   "w": "Firms may find and fix security holes faster.",
+   "more": "Each eligible customer can get $50,000 in credits. The credits expire March 31, 2027. JPMorgan Chase is using the tools to test its defenses.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Up to $25 million in credits for eligible customers",
+     "quote": "we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+     "text": "Credit size and expiry",
+     "quote": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+     "text": "JPMorgan Chase uses the cyber models",
+     "quote": "For example, JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing.",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+     "text": "OpenAI expands work with AWS on cyber defenses",
+     "quote": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "SAFETY",
+   "h": "OpenAI explains how it tests AI behavior",
+   "t": "OpenAI outlined three ways it checks its AI. It says no single test is enough.",
+   "w": "It shows how one lab tries to check its AI is safe.",
+   "more": "The methods are fixed tests, watching real use, and AI bug hunters. Each method has limits. OpenAI says it cannot claim progress without measuring it.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/how-we-measure-alignment/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Three approaches to measuring alignment",
+     "quote": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment.",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    },
+    {
+     "text": "Together they give stronger evidence than any one alone",
+     "quote": "Together, they provide stronger evidence of model alignment than any one can alone.",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    },
+    {
+     "text": "No progress claim without measurement",
+     "quote": "We cannot claim progress in alignment without being able to measure it.",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "TRENDING ON HACKER NEWS",
+   "h": "Popular thread asks if AI found old attack",
+   "t": "A Hacker News post asks a question. Did AI rediscover a code attack the NSA knew in 2015?",
+   "w": "It is an open debate, not a confirmed fact.",
+   "more": "The post is a question, not a finding. It sits on the Hacker News front page. We have not checked its claim.",
+   "src": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "Front-page post title asks the question",
+     "quote": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "url": "https://news.ycombinator.com/"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "TRENDING ON HACKER NEWS",
+   "h": "Hacker News debates a Claude jailbreak headline",
+   "t": "A popular thread links to an IEEE story. Its headline says Claude falls for old tricks.",
+   "w": "It is a headline claim that we did not test.",
+   "more": "The thread sits on the Hacker News front page. It links to a story on ieee.org. We have not read or checked the story itself.",
+   "src": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "Front-page thread title about Claude and old jailbreak exploits",
+     "quote": "Claude still falls for old jailbreak exploits ( ieee.org )",
+     "url": "https://news.ycombinator.com/"
+    }
+   ]
+  }
+ ]
+}
