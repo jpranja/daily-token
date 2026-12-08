@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch every claim url and check its quote is on the page. Writes evidence/<date>.json.
 Run: python3 verify.py [stories.json]   (exit 1 if any claim fails)"""
-import datetime, ipaddress, json, socket, sys, unicodedata, urllib.request
+import datetime, ipaddress, json, re, socket, sys, unicodedata, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -9,6 +9,7 @@ from urllib.parse import urlparse
 from build import HERE, check, claims_of, content_sha
 
 MAX_BYTES = 3_000_000
+GH_REPO = re.compile(r"https://github\.com/([\w.-]+)/([\w.-]+?)/?")
 
 
 class Text(HTMLParser):
@@ -55,15 +56,31 @@ class Safe(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch(url):
-    """Return page text, or raise. shortcut: plain GET, no JavaScript; pages that need JS fail, add a text source."""
+def get(url, accept=None):
+    """Return the body as text, or raise. shortcut: plain GET, no JavaScript; pages that need JS fail, add a text source."""
     public_https(url)
-    req = urllib.request.Request(url, headers={"User-Agent": "DailyTokenChecker/1.0"})
-    with urllib.request.build_opener(Safe).open(req, timeout=20) as r:
+    h = {"User-Agent": "DailyTokenChecker/1.0", **({"Accept": accept} if accept else {})}
+    with urllib.request.build_opener(Safe).open(urllib.request.Request(url, headers=h), timeout=20) as r:
         raw = r.read(MAX_BYTES + 1)
         if len(raw) > MAX_BYTES:
             raise ValueError("page too large")
-        return page_text(raw.decode(r.headers.get_content_charset() or "utf-8", "replace"))
+        return raw.decode(r.headers.get_content_charset() or "utf-8", "replace")
+
+
+def markdown_text(md):
+    md = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", md)  # [text](link) and images keep only their text
+    return page_text(re.sub(r"[*`]|^[ \t]*[#>]+", "", md, flags=re.M))  # keep inline HTML tags intact
+
+
+def fetch(url, get=get):
+    """Return page text, or raise. A github.com repo page is read through the GitHub API instead:
+    the cloud sandbox gets 403 from github.com, and the API holds the same description and README."""
+    m = GH_REPO.fullmatch(url)
+    if not m:
+        return page_text(get(url))
+    api = f"https://api.github.com/repos/{m[1]}/{m[2]}"
+    desc = json.loads(get(api)).get("description") or ""
+    return desc + " " + markdown_text(get(api + "/readme", "application/vnd.github.raw"))
 
 
 def verify(d, get=fetch, evidence=HERE / "evidence"):

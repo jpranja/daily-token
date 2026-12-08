@@ -10,7 +10,7 @@ Read `sources.md`. For each source, fetch its news page or feed and list items f
 - A story needs a lab's own post (`level: "lab"`, every claim url on a site in `LAB_HOSTS` in `build.py`) or claims from 2 different sites (`level: "press"`). Otherwise drop it. Rumours without a second site are dropped.
 - Pick up to 10 items, mixed. First one is the lead and must be real news (`lab` or `press`). Fewer solid items: publish fewer, never pad. Zero: do not publish.
 - Aim for about 6 news items and 3 or 4 trending items. Trending kinds:
-  - GitHub repo blowing up (GitHub trending page, `level: "trend"`). Claim = the repo's own description text on github.com. Do not state star counts unless they are in the quote you fetched.
+  - GitHub repo blowing up (GitHub trending page, `level: "trend"`). Claim = a sentence from the repo's description or README, with `url` set to the repo's main page `https://github.com/OWNER/REPO` (nothing after the repo name). `verify.py` reads that page through the GitHub API, so quote plain words, not a heading or table. Do not state star counts unless they are in the quote you fetched.
   - Hugging Face trending model or Hacker News top AI thread (`level: "trend"`, claim quote from that page).
   - Viral prompt or post on X (`level: "unchecked"`, at most 3, never the lead). Code cannot fetch X, so find it by web search, link the post (`src.url` on x.com or twitter.com), no `claims`, no digits in `h`, `t`, `w`. Write what the post says in your own words and hedge ("a post says"). Skip anything you cannot find a real post link for.
 

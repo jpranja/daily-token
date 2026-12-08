@@ -93,6 +93,16 @@ with tempfile.TemporaryDirectory() as t:
             raise SystemExit("allowed " + u)
         except ValueError:
             pass
+    # github.com repo pages are read through the API: description plus README, markdown stripped
+    calls = []
+    def gh(u, accept=None):
+        calls.append(u)
+        return '{"description": "Run big models \u2014 anywhere"}' if u.endswith("/Strata") else '<p align="center"><img alt="logo"></p>\n> Note\n# Strata\nWorks on **every** [Mac](https://x.y) and `PC`.'
+    txt = verify.norm(verify.fetch("https://github.com/Niko1221/Strata/", gh))
+    assert "run big models - anywhere" in txt and "works on every mac and pc." in txt and "note strata" in txt, txt
+    assert calls == ["https://api.github.com/repos/Niko1221/Strata", "https://api.github.com/repos/Niko1221/Strata/readme"]
+    assert verify.fetch("https://github.com/trending", lambda u, a=None: "<p>page</p>").strip() == "page"  # not a repo: fetched as is
+    assert verify.fetch("https://github.com/a/b/issues/1", lambda u, a=None: "<p>page</p>").strip() == "page"
     assert "secret" not in verify.page_text("<script>secret</script><p>shown</p>") and "shown" in verify.page_text("<p>shown</p>")
 
     # strict build needs matching, passing evidence
