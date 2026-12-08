@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-08",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Two AI labs report internet security weaknesses",
+   "t": "OpenAI and Anthropic report weaknesses in some internet security math. They say it is not an immediate threat to the public.",
+   "w": "The labs say the public is not at immediate risk.",
+   "more": "Anthropic says it reported the weaknesses to the US government. Both labs are moving their own systems sooner. They are also adding safeguards around their models.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic and OpenAI say the findings are not an immediate threat to the public",
+     "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "text": "Anthropic reported the weaknesses to the US government",
+     "quote": "We promptly reported these weaknesses to the US government and have been working closely with them since then",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "text": "Anthropic and OpenAI are moving their own systems sooner",
+     "quote": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "text": "Both companies are adding safeguards around their models",
+     "quote": "Both companies are also increasing safeguards around our commercial and internal models",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "ANTHROPIC",
+   "h": "Anthropic says one AI measure falls short",
+   "t": "Anthropic argues one common AI measure misses what makes models capable. It warns limits on one step could push labs to another.",
+   "w": "Anthropic says the science of AI safety is not solid yet.",
+   "more": "The post is from Anthropic. It looks at one way to set a speed limit on AI. It says labs could shift to other training methods. Anthropic says no solid science of alignment exists yet.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic says the measure misses what makes models capable",
+     "quote": "Loss misses a lot about what makes models capable.",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "text": "Anthropic says limits on one step could push labs to another",
+     "quote": "If only pretraining is limited, labs will scale up RL instead.",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "text": "Anthropic says there is no solid science of alignment",
+     "quote": "We do not have a solid science of alignment.",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    }
+   ]
+  }
+ ]
+}
