@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-09",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Two AI labs find flaws in internet encryption",
+   "t": "Both labs found weak spots in maths that guard the internet. They say there is no immediate threat to the public.",
+   "w": "Both labs will upgrade their own systems to safer locks in 2027.",
+   "more": "The weaknesses are in the maths itself and have always existed. The labs found them while testing unreleased models. They told the US government and are not sharing their methods. New safeguards should stop their models helping with new attacks.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic and OpenAI researchers separately found weaknesses in some internet cryptography",
+     "quote": "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "text": "The weaknesses are not an immediate threat",
+     "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "text": "The labs will move their own systems in the first half of 2027",
+     "quote": "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "text": "They told the US government",
+     "quote": "We promptly reported these weaknesses to the US government and have been working closely with them since then",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "text": "Safeguards against new attacks",
+     "quote": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "SECURITY",
+   "h": "OpenAI helps hunt a serious Windows software flaw",
+   "t": "A security firm used OpenAI's Codex to find a serious bug. Microsoft has since released a security update.",
+   "w": "If you run Windows servers, check for the update.",
+   "more": "The flaw, called NemesIIS, was found by Searchlight Cyber. It affects software shared by Microsoft Exchange Server and SharePoint Server. OpenAI helped work out who was at risk. OpenAI notes the bug reaches beyond those two products.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/vulnerability-response-with-ai/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Searchlight Cyber found a serious bug in .NET on Windows using Codex",
+     "quote": "discovered a serious vulnerability in .NET on Windows using Codex and OpenAI’s Daybreak",
+     "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+     "text": "The flaw is called NemesIIS",
+     "quote": "The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server.",
+     "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+     "text": "Microsoft released an update",
+     "quote": "Microsoft has released a security update",
+     "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+     "text": "The bug reaches further",
+     "quote": "the vulnerability extends beyond Exchange and SharePoint",
+     "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    }
+   ]
+  },
+  {
+   "icon": "rocket",
+   "tag": "PRODUCTS",
+   "h": "Google launches Nano Banana 3 image editor",
+   "t": "Google's new image model lets you edit single objects. The rest of the picture stays as it was.",
+   "w": "Making a flyer or invite gets simpler.",
+   "more": "It can split a picture into layers. You can save custom styles and start from templates. It is in the Gemini app today. Images carry SynthID watermarks to show where they came from.",
+   "src": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Google released Nano Banana 3 and it edits single objects",
+     "quote": "Nano Banana 3 is our best and most precise image model yet. Pick out any object in an image and edit it while the rest of the scene stays intact.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "text": "It splits images into layers",
+     "quote": "It lets you isolate objects, split images into editable layers, and make detailed edits",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "text": "Templates and custom styles in Gemini",
+     "quote": "You can now start with ready-made templates, save custom styles for future projects, and adjust specific objects without changing the rest of your picture.",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+     "text": "Useful for flyers and invites",
+     "quote": "for flyers, invites, and social posts. You can try them in the Gemini app today.",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+     "text": "Watermarks",
+     "quote": "Generated images include SynthID watermarks and C2PA credentials to help you verify digital content origins.",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    }
+   ]
+  }
+ ]
+}
