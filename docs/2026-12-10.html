@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Token</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito:wght@700;900&family=Playfair+Display:wght@800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#2b2233;--bg:#e9e6df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:'Nunito',system-ui,sans-serif;color:var(--k);padding:16px 12px 40px}
+svg{display:block;shape-rendering:crispEdges}
+#app{max-width:1040px;margin:0 auto;background:#f6ecd2;border:6px double var(--k);padding:20px 24px 26px;font-family:'Lora',serif;box-shadow:10px 10px 0 #2b223322}
+.top{display:flex;justify-content:space-between;gap:8px;font:800 12px 'Nunito';letter-spacing:.1em;text-transform:uppercase;border-bottom:3px double var(--k);padding-bottom:5px}
+h1{font:700 clamp(40px,9vw,84px)/1 'UnifrakturCook',serif;text-align:center;margin:8px 0 2px}
+.tag2{text-align:center;font:italic 700 15px 'Lora';border-top:1px solid var(--k);border-bottom:3px double var(--k);padding:4px;margin-bottom:16px}
+.tag{font:700 10px/1 'Nunito';letter-spacing:.14em;background:var(--k);color:#fff;padding:5px 7px;display:inline-block}
+.why{font-weight:900;font-size:15px;background:#fffc;border:3px solid var(--k);padding:5px 9px;margin-top:8px;display:inline-block}
+.why::before{content:"So: "}
+.src{display:inline-block;margin-top:8px;margin-left:8px;font:800 13px 'Nunito';color:var(--k)}
+.cols{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.cols.wide{grid-template-columns:1fr}.cols.wide .list{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.big{background:var(--c);border:4px solid var(--k);padding:16px;text-align:center}
+.big .ic{display:flex;justify-content:center;margin-bottom:8px}
+.big h2{font:800 clamp(26px,4vw,38px)/1.05 'Playfair Display',serif;margin:8px 0}
+.big p{font-size:17px;line-height:1.4;font-weight:500}
+.list{display:flex;flex-direction:column;gap:12px}
+.it{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid var(--k);padding-bottom:10px}
+.it .ic{background:var(--c);border:3px solid var(--k);padding:4px;flex:none}
+.it h3{font:800 18px/1.1 'Playfair Display',serif;margin-bottom:3px}
+.it p{font-size:14.5px;line-height:1.3}
+.more{font-size:14px;line-height:1.35;margin-top:6px}
+.big .more{font-size:16px}
+.it .why{font-size:13px;padding:3px 7px;margin-top:5px}
+.it .src{font-size:12px;margin-left:6px}
+footer{margin-top:16px;border-top:3px double var(--k);padding-top:8px;font:700 12px 'Nunito';text-align:center}
+.nav{display:flex;justify-content:space-between;gap:8px;font:800 13px 'Nunito';margin:-6px 0 14px}.nav a{color:var(--k)}.nav a:hover{background:var(--k);color:#fff}
+.arc{display:flex;flex-direction:column;gap:8px}.arc a{color:var(--k);text-decoration:none;border:3px solid var(--k);background:#fffaf0;padding:8px 10px;font:700 15px 'Lora'}.arc a:hover{background:#ffd84d}.arc b{font:900 13px 'Nunito';margin-right:8px}
+.lv{display:inline-block;margin:8px 0 0 8px;font:800 11px 'Nunito';letter-spacing:.06em;text-transform:uppercase;color:#1d6b3a}
+.lv.un{color:#a4471f}
+.vh{position:absolute;left:-9999px}
+@media(max-width:720px){#app{padding:14px}.cols,.cols.wide .list{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main id="app"></main>
+<script id="data" type="application/json">{"date": "2026-12-10", "stories": [{"icon": "shield", "tag": "BIG STORY", "h": "ChatGPT will warn and pause risky accounts", "t": "OpenAI added new safeguards for talk about violence. ChatGPT may warn you, end a chat or pause an account.", "w": "AI firms are trying to stop harm earlier.", "more": "OpenAI says the tools target people fixated on violence. A pause can last 24 hours. Talking about violence alone does not end a chat. OpenAI says it built the tools with Moonshot, a safety group.", "src": {"name": "OpenAI", "url": "https://openai.com/index/violence-interventions-in-chatgpt/"}, "level": "lab", "claims": [{"text": "New ChatGPT interventions: warnings, ended chats, pauses", "quote": "new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.", "url": "https://openai.com/index/violence-interventions-in-chatgpt/"}, {"text": "A pause lasts 24 hours", "quote": "we may temporarily pause access to the account for 24 hours.", "url": "https://openai.com/index/violence-interventions-in-chatgpt/"}, {"text": "Talking about violence alone does not end a chat", "quote": "Discussing violence is not, by itself, a reason to end a chat.", "url": "https://openai.com/index/violence-interventions-in-chatgpt/"}, {"text": "Built with Moonshot, an online safety group", "quote": "We developed these interventions in partnership with", "url": "https://openai.com/index/violence-interventions-in-chatgpt/"}]}, {"icon": "shield", "tag": "SECURITY", "h": "AI labs find weak spots in encryption", "t": "Anthropic and OpenAI found flaws in some internet cryptography. They say it is not an immediate threat.", "w": "Your online accounts are not at immediate risk.", "more": "Researchers found the flaws while testing unreleased models. Both labs reported them to the US government. The labs say newer post-quantum standards are not affected. Both plan to move their own systems sooner.", "src": {"name": "Anthropic", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}, "level": "lab", "claims": [{"text": "Both labs found weaknesses in some cryptography", "quote": "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}, {"text": "Not an immediate threat; post-quantum standards unaffected", "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}, {"text": "Reported to the US government", "quote": "We promptly reported these weaknesses to the US government", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}, {"text": "Labs are moving their own systems sooner", "quote": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems", "url": "https://www.anthropic.com/news/joint-statement-cryptography"}]}, {"icon": "rocket", "tag": "NEW MODEL", "h": "Google launches Nano Banana 3 image model", "t": "Google released a new image model. You can edit single objects and remove backgrounds.", "w": "Photo and design edits get easier for everyone.", "more": "Google says the model can split a picture into layers. You can change colors or swap text without redrawing the scene. It is rolling out in Google tools, Adobe and Figma.", "src": {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}, "level": "lab", "claims": [{"text": "Nano Banana 3 is Google's new image model", "quote": "We’re introducing Nano Banana 3, our newest image model designed to give you precise control over your visual creations.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}, {"text": "Object edits, layers, colors, text, backgrounds", "quote": "letting you separate visuals into distinct layers to adjust colors, swap text, and remove backgrounds with a simple tap.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}, {"text": "Rolling out in Adobe and Figma", "quote": "You'll find it rolling out today across Google tools, Adobe, and Figma.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"}]}, {"icon": "flask", "tag": "ENERGY", "h": "OpenAI shares how much power a chat uses", "t": "OpenAI measured real ChatGPT and Codex queries. It also shared what a typical query used.", "w": "You get real numbers instead of guesses.", "more": "OpenAI says studies disagree because they measure different things. It reports typical, average and large queries. The numbers cover queries from July 2026. A typical query matched a TV running 15 seconds.", "src": {"name": "OpenAI", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"}, "level": "lab", "claims": [{"text": "Studies differ because they measure different things", "quote": "The short answer is that different studies measure different things.", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"}, {"text": "Typical query power use is 0.33 watt-hours", "quote": "0.33 watt-hours, about as much as a TV uses in 15 seconds.", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"}, {"text": "Estimate covers ChatGPT and Codex queries in July 2026", "quote": "how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"}]}], "nav": {"prev": "2026-12-09", "next": null}}</script>
+<script>
+const PAL={k:'#2b2233',r:'#e2574c',o:'#f4a340',y:'#ffd84d',g:'#6fbf73',d:'#3f8f55',b:'#4a9be0',l:'#d8f0ff',p:'#f28fb3',v:'#8a63d2',w:'#fff',s:'#bdb8cc'};
+const IC={
+robot:[".....kk.....",".....kr.....","..kkkkkkkk..",".kbbbbbbbbk.",".kbwwbbwwbk.",".kbwkbbwkbk.",".kbbbbbbbbk.",".kbkkkkkkbk.",".kbbbbbbbbk.","..kkkkkkkk..","...kyyyyk...","...kkkkkk..."],
+chip:[".k.k.k.k.k..",".kkkkkkkkkk.",".kggggggggk.","kkgkkkkkkgkk",".kgkddddkgk.","kkgkddddkgkk",".kgkddddkgk.","kkgkkkkkkgkk",".kggggggggk.",".kkkkkkkkkk.",".k.k.k.k.k..","............"],
+bag:["....kkkk....","....krrk....",".....kk.....","...kggggk...","..kggggggk..",".kgggkkgggk.",".kggkgggggk.",".kgggkkgggk.",".kgggggkggk.",".kgggkkkggk.","..kggggggk..","...kkkkkk..."],
+shield:[".kkkkkkkkkk.",".kbbbbbbbbk.",".kbbbwwbbbk.",".kbbwwwwbbk.",".kbbbwwbbbk.",".kbbbwwbbbk.","..kbbbbbbk..","..kbbbbbbk..","...kbbbbk...","....kbbk....",".....kk.....","............"],
+rocket:[".....kk.....","....krrk....","...krwwrk...","...kwwwwk...","...kwbbwk...","...kwbbwk...","...kwwwwk...","..kkwwwwkk..",".krkkkkkkrk.","....kook....",".....yy.....",".....y......"],
+flask:["....kkkk....","....kwwk....","....kwwk....","....kwwk....","...kwwwwk...","..kwwwwwwk..","..kppppppk..",".kppppppppk.",".kppppppppk.",".kppppppppk.",".kkkkkkkkkk.","............"],
+gear:["....kyyk....","..k.kyyk.k..","..kkyyyykk..","...kyyyyk...","kkyyyyyyyykk","kyyykkkkyyyk","kyyyk..kyyyk","kyyykkkkyyyk","kkyyyyyyyykk","...kyyyyk...","..kkyyyykk..","....kyyk...."]
+};
+const COL={robot:'#ff9a8a',chip:'#8fe3b4',bag:'#ffd84d',shield:'#8ccdf7',rocket:'#c9b0ff',flask:'#ffc2dc',gear:'#ffb86b'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function spr(n,sc){let r='';IC[n].forEach((row,y)=>[...row].forEach((c,x)=>{if(PAL[c])r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${PAL[c]}"/>`}));return `<svg width="${12*sc}" height="${12*sc}" viewBox="0 0 12 12" aria-hidden="true">${r}</svg>`}
+
+const D=JSON.parse(document.getElementById('data').textContent);
+const fmt=(x,o={weekday:'short',day:'numeric',month:'short'})=>new Date(x+'T12:00:00').toLocaleDateString('en-GB',o);
+const date=fmt(D.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.title='The Daily Token, '+date;
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const link=s=>`<a class="src" href="${esc(s.src.url)}" target="_blank" rel="noopener noreferrer">${esc(s.src.name)} (${esc(host(s.src.url))}) &rarr;<span class="vh"> opens in new tab</span></a>`;
+const lv=s=>{if(s.level==='unchecked')return `<span class="lv un">&#9888; Seen on X, not verified</span>`;if(s.level==='trend')return `<span class="lv">&#10003; Matched to its page</span>`;const n=new Set(s.claims.map(c=>host(c.url).split('.').slice(-2).join('.'))).size;return `<span class="lv">&#10003; ${s.level==='lab'?'Confirmed by the lab':'Reported by '+n+' outlets'}</span>`};
+const nv=(d,l)=>`<a href="${esc(d)}.html">${l}</a>`;
+const nav=()=>{const n=D.nav||{};return `<div class="nav">${n.prev?nv(n.prev,'&larr; '+esc(fmt(n.prev))):'<span></span>'}<a href="archive.html">Archive</a>${n.next?nv(n.next,esc(fmt(n.next))+' &rarr;'):'<span></span>'}</div>`};
+const more=s=>s.more?`<p class="more">${esc(s.more)}</p>`:'';
+function issue(){const [lead,...rest]=D.stories;
+document.getElementById('app').innerHTML=`
+<div class="top"><span>Yesterday in AI</span><span>${esc(date)}</span><span>Free</span></div>
+<h1>The Daily Token</h1><div class="tag2">&ldquo;Yesterday in AI, in plain words&rdquo;</div>
+${nav()}
+<div class="cols${rest.length>4?' wide':''}">
+ <section class="big" style="--c:${COL[lead.icon]}"><div class="ic">${spr(lead.icon,14)}</div><span class="tag">${esc(lead.tag)}</span><h2>${esc(lead.h)}</h2><p>${esc(lead.t)}</p>${more(lead)}<div class="why">${esc(lead.w)}</div>${link(lead)}${lv(lead)}</section>
+ <div class="list">${rest.map(s=>`<article class="it" style="--c:${COL[s.icon]}"><div class="ic">${spr(s.icon,5)}</div><div><h3>${esc(s.h)}</h3><p>${esc(s.t)}</p>${more(s)}<div class="why">${esc(s.w)}</div>${link(s)}${lv(s)}</div></article>`).join('')}</div>
+</div>
+<footer>How we check: facts in each item are matched to a quote on its source page before this is published.${D.stories.some(s=>s.level==='unchecked')?' Items marked &ldquo;not verified&rdquo; are posts seen on X that we could not check.':''} Written by AI, so it can still be wrong. Check the link.</footer>`;
+}
+function archive(){document.title='The Daily Token, archive';document.getElementById('app').innerHTML=`<div class="top"><span>Archive</span><span>${D.archive.length} issues</span><span>Free</span></div><h1>The Daily Token</h1><div class="nav"><a href="index.html">Today</a></div><div class="arc">${D.archive.map(a=>`<a href="${esc(a.date)}.html"><b>${esc(fmt(a.date))}</b> ${esc(a.h)}</a>`).join('')}</div>`}
+D.archive?archive():issue();
+// a cached copy (bookmark, home-screen icon) fetches the live page and swaps itself if the data changed
+fetch(location.href,{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/);if(m&&m[1]!==document.getElementById('data').textContent){document.open();document.write(t);document.close()}}).catch(()=>{});
+</script>
+</body>
+</html>
