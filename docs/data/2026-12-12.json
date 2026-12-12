@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-12",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "OpenAI launches its new GPT-6.3 Astra model",
+   "t": "OpenAI released its new flagship AI model. It can now take in sound and motion directly.",
+   "w": "ChatGPT Plus, Pro and Business users get more room to use it.",
+   "more": "OpenAI calls it its new flagship model. It reads sound and motion directly. Plus, Pro and Business users get 3x more usage than before.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "OpenAI launched GPT-6.3 Astra as its new flagship",
+     "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "text": "It can perceive motion and sound directly",
+     "quote": "for the first time, Astra can perceive motion and sound directly.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "text": "Usage is 3x higher for paid ChatGPT plans",
+     "quote": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "AI SAFETY",
+   "h": "Anthropic updates its AI risk ratings",
+   "t": "Anthropic updated its risk report. Automated AI research risk is now called uncertain.",
+   "w": "A top AI lab says its own risk picture got less certain.",
+   "more": "The update covers two risks. One is an AI acting against human goals. The other is AI doing AI research itself. Anthropic has delayed training its next big model until January.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Misalignment risk is low but has increased",
+     "quote": "Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "text": "Automated AI R&D risk now uncertain",
+     "quote": "We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "text": "Pretraining of next model delayed until January",
+     "quote": "we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "AI IMAGES",
+   "h": "Google's AI image checker reads more labels",
+   "t": "Google's tool now reads content labels too. It checks pictures, video and audio.",
+   "w": "You get more context about a file in one place.",
+   "more": "The tool also looked for hidden watermarks. Now it also reads content credentials. HeyGen is a new partner.",
+   "src": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Detector checks C2PA credentials and watermarks, HeyGen is new partner",
+     "quote": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+     "text": "Verify AI API is generally available for images",
+     "quote": "Google Cloud is also making the Verify AI API generally available for images",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "NEW TOOLS",
+   "h": "Google releases two new speech-to-text models",
+   "t": "Google launched two models that turn speech into text. One handles live calls. One handles long recordings.",
+   "w": "Captions and voice tools may be more accurate.",
+   "more": "The live model handles noisy phone calls. The other handles recordings up to eight hours long. Users can add up to 1,000 custom terms for special words.",
+   "src": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Live model covers 88 languages and noisy calls",
+     "quote": "Gemini Transcribe Live 1 handles real-time streaming across 88 languages for voice agents and noisy phone calls.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "text": "Other model handles audio up to eight hours",
+     "quote": "Gemini Transcribe 1 processes pre-recorded audio up to eight hours long with timestamps and multi-speaker separation.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "text": "Up to 1,000 custom terms",
+     "quote": "let you add up to 1,000 custom terms to capture specialized vocabulary correctly.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "text": "Higher-accuracy speech-to-text",
+     "quote": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SECURITY",
+   "h": "Mozilla used AI to find Firefox bugs",
+   "t": "OpenAI says Mozilla found many Firefox flaws with its AI. Engineers review the findings.",
+   "w": "Your browser may get safer faster.",
+   "more": "This comes from OpenAI's own customer story. The team built a workflow around GPT-6 Cyber. It tested suspected flaws with fuzzing tools. Verified findings go to Mozilla engineers for review before fixes are merged.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "146 bugs in about three weeks, 17 high-severity",
+     "quote": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+     "text": "Engineers review findings before merge",
+     "quote": "Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase.",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+     "text": "Workflow tested flaws with fuzzing tools",
+     "quote": "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes.",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    }
+   ]
+  },
+  {
+   "icon": "rocket",
+   "tag": "TRENDING ON HACKER NEWS",
+   "h": "OpenFace aims to preserve open AI models",
+   "t": "A new site wants to preserve open AI models long term. Anyone can mirror it.",
+   "w": "Open AI models could stay available if a host takes them down.",
+   "more": "It drew a big thread on Hacker News. Models and datasets are shared across many computers. Anyone can copy it. It is non-commercial.",
+   "src": {
+    "name": "OpenFace",
+    "url": "https://openface.co/"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "OpenFace is an archive for open-source AI",
+     "quote": "Open models and datasets preserved across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.",
+     "url": "https://openface.co/"
+    },
+    {
+     "text": "Non-commercial, anyone can mirror",
+     "quote": "MIT-licensed, non-commercial, zero central storage — anyone can mirror it.",
+     "url": "https://openface.co/"
+    },
+    {
+     "text": "Thread on Hacker News front page",
+     "quote": "OpenFace – A permanent archive for open-source AI models ( openface.co )",
+     "url": "https://news.ycombinator.com/item?id=50850418"
+    }
+   ]
+  },
+  {
+   "icon": "chip",
+   "tag": "TRENDING ON HUGGING FACE",
+   "h": "Qwen4 model trends on Hugging Face",
+   "t": "An open AI model called Qwen4-35B-A3B is trending. Its files are posted online.",
+   "w": "It shows which open AI models people are trying now.",
+   "more": "The page lists its weights and settings files. Its makers recently updated a speed feature. They say the main weights did not change.",
+   "src": {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "Page holds weights and config for the model",
+     "quote": "Qwen4-35B-A3B This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format.",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "text": "Dec 7 update improved speed, weights unchanged",
+     "quote": "Update (2026/12/07): The Multi-Token Prediction (MTP) module has been updated to improve generation speed; the main model weights remain unchanged",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "PROMPT OF THE DAY",
+   "h": "A post claims one prompt made a video",
+   "t": "A post says one short prompt made a whole video. The prompt asked for the most AI-slop video possible.",
+   "w": "It shows how little text a new video model may need.",
+   "more": "The post is on X and has not been checked. It says the new Astra model made the video. Treat the claim with care.",
+   "src": {
+    "name": "X (unverified)",
+    "url": "https://x.com/MatthewBerman/status/2131483662709592168"
+   },
+   "level": "unchecked",
+   "claims": []
+  }
+ ]
+}
