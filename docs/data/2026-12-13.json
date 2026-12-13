@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-13",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "OpenAI launches GPT-6.3 Astra, its new flagship",
+   "t": "OpenAI released GPT-6.3 Astra. It calls it its new flagship model.",
+   "w": "Chatbots and tools built on it may get better at hard work.",
+   "more": "OpenAI says it sets a new frontier in coding and design. A persistent mode lets it spend more time on one request.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "OpenAI introduced GPT-6.3 Astra as its new flagship model",
+     "quote": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "text": "OpenAI says it sets a new frontier in coding, visual design and professional work",
+     "quote": "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "text": "Persistent mode gives more time on one request",
+     "quote": "Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "AI SAFETY",
+   "h": "Anthropic rates catastrophic misalignment risk low, but higher",
+   "t": "Anthropic posted a risk update. It calls catastrophic misalignment risk low, but higher than in August.",
+   "w": "Safety reports help you judge how AI makers see their own risks.",
+   "more": "Anthropic says the update is not based on any internal incident. It says the risk is low but has increased since August.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic rates catastrophic misalignment risk low but higher than August",
+     "quote": "Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "text": "The update is not based on an internal incident",
+     "quote": "This update is not based on any internal incident or specific observation about alignment-related behavior.",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "AI AND ENERGY",
+   "h": "OpenAI says studies of AI water use differ",
+   "t": "OpenAI posted about AI water and power use. It says studies measure different things.",
+   "w": "Numbers about AI's footprint differ, so check what each one counts.",
+   "more": "OpenAI says different studies measure different things. Water use varies even more across data centers in its study. Cooling systems are part of the reason. It says its numbers are not fixed.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Studies measure different things",
+     "quote": "The short answer is that different studies measure different things.",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "text": "Water use varies more, partly due to cooling systems",
+     "quote": "Water use varies even more, in part because the data centers in our study use different cooling systems.",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "text": "Numbers are not fixed as efficiency improves",
+     "quote": "These numbers aren't fixed: we're getting more efficient all the time.",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    }
+   ]
+  }
+ ]
+}
