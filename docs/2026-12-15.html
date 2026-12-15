@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Token</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito:wght@700;900&family=Playfair+Display:wght@800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#2b2233;--bg:#e9e6df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:'Nunito',system-ui,sans-serif;color:var(--k);padding:16px 12px 40px}
+svg{display:block;shape-rendering:crispEdges}
+#app{max-width:1040px;margin:0 auto;background:#f6ecd2;border:6px double var(--k);padding:20px 24px 26px;font-family:'Lora',serif;box-shadow:10px 10px 0 #2b223322}
+.top{display:flex;justify-content:space-between;gap:8px;font:800 12px 'Nunito';letter-spacing:.1em;text-transform:uppercase;border-bottom:3px double var(--k);padding-bottom:5px}
+h1{font:700 clamp(40px,9vw,84px)/1 'UnifrakturCook',serif;text-align:center;margin:8px 0 2px}
+.tag2{text-align:center;font:italic 700 15px 'Lora';border-top:1px solid var(--k);border-bottom:3px double var(--k);padding:4px;margin-bottom:16px}
+.tag{font:700 10px/1 'Nunito';letter-spacing:.14em;background:var(--k);color:#fff;padding:5px 7px;display:inline-block}
+.why{font-weight:900;font-size:15px;background:#fffc;border:3px solid var(--k);padding:5px 9px;margin-top:8px;display:inline-block}
+.why::before{content:"So: "}
+.src{display:inline-block;margin-top:8px;margin-left:8px;font:800 13px 'Nunito';color:var(--k)}
+.cols{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.cols.wide{grid-template-columns:1fr}.cols.wide .list{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.big{background:var(--c);border:4px solid var(--k);padding:16px;text-align:center}
+.big .ic{display:flex;justify-content:center;margin-bottom:8px}
+.big h2{font:800 clamp(26px,4vw,38px)/1.05 'Playfair Display',serif;margin:8px 0}
+.big p{font-size:17px;line-height:1.4;font-weight:500}
+.list{display:flex;flex-direction:column;gap:12px}
+.it{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid var(--k);padding-bottom:10px}
+.it .ic{background:var(--c);border:3px solid var(--k);padding:4px;flex:none}
+.it h3{font:800 18px/1.1 'Playfair Display',serif;margin-bottom:3px}
+.it p{font-size:14.5px;line-height:1.3}
+.more{font-size:14px;line-height:1.35;margin-top:6px}
+.big .more{font-size:16px}
+.it .why{font-size:13px;padding:3px 7px;margin-top:5px}
+.it .src{font-size:12px;margin-left:6px}
+footer{margin-top:16px;border-top:3px double var(--k);padding-top:8px;font:700 12px 'Nunito';text-align:center}
+.nav{display:flex;justify-content:space-between;gap:8px;font:800 13px 'Nunito';margin:-6px 0 14px}.nav a{color:var(--k)}.nav a:hover{background:var(--k);color:#fff}
+.arc{display:flex;flex-direction:column;gap:8px}.arc a{color:var(--k);text-decoration:none;border:3px solid var(--k);background:#fffaf0;padding:8px 10px;font:700 15px 'Lora'}.arc a:hover{background:#ffd84d}.arc b{font:900 13px 'Nunito';margin-right:8px}
+.lv{display:inline-block;margin:8px 0 0 8px;font:800 11px 'Nunito';letter-spacing:.06em;text-transform:uppercase;color:#1d6b3a}
+.lv.un{color:#a4471f}
+.vh{position:absolute;left:-9999px}
+@media(max-width:720px){#app{padding:14px}.cols,.cols.wide .list{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main id="app"></main>
+<script id="data" type="application/json">{"date": "2026-12-15", "stories": [{"icon": "robot", "tag": "BIG STORY", "h": "OpenAI launches Skydive to control your computer", "t": "Skydive turns spoken or typed words into actions on your screen. OpenAI says it works over 10 times faster than before.", "w": "Some Mac users may soon talk their computer through chores.", "more": "It began rolling out on Monday for Pro users. Not in the European Economic Area, UK or Switzerland. OpenAI says Windows is coming soon. You can stop it at any time with the on-screen stop button.", "src": {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive"}, "level": "lab", "claims": [{"text": "Skydive works at speeds over 10 times faster than ChatGPT's existing computer use", "quote": "watch it happen in real-time at speeds over 10× faster", "url": "https://openai.com/index/meet-skydive"}, {"text": "Skydive is rolling out today on Mac to Pro users outside the EEA, UK and Switzerland", "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland", "url": "https://openai.com/index/meet-skydive"}, {"text": "OpenAI is working to bring it to Windows soon", "quote": "We’re working to bring it to Pro users in these areas, and to Windows, soon.", "url": "https://openai.com/index/meet-skydive"}, {"text": "You can stop Skydive with the on-screen stop button", "quote": "You can stop and exit Skydive immediately at any time by clicking the on-screen stop button", "url": "https://openai.com/index/meet-skydive"}]}, {"icon": "robot", "tag": "AI ASSISTANTS", "h": "Google launches a Gemini agent in its app", "t": "Google revamped Gemini into a more active assistant. It can flag emails, shop and make calls for you.", "w": "It could take over small chores like calls.", "more": "It began rolling out Monday in the US, Canada, Australia, South Korea. It is open to free accounts too. But it shares the same usage limits as other Gemini features. Some features, like calling, are limited to the US.", "src": {"name": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"}, "level": "press", "claims": [{"text": "The agent is rolling out today in the US, Canada, Australia and South Korea", "quote": "This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea.", "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"}, {"text": "It can flag emails, shop and make calls", "quote": "The company says Gemini is capable of a typical list of agentic tasks, like flagging email updates, shopping for products, and making calls on your behalf.", "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"}, {"text": "It is available for all accounts but shares compute limits", "quote": "The agent will be available for all accounts, from free to the high-priced Ultra tiers. However, it shares the same compute limits as other Gemini features.", "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"}, {"text": "Calling and Google Pay are limited to the US", "quote": "The Gemini Agent’s calling and Google Pay features are also limited to the US.", "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"}]}, {"icon": "shield", "tag": "SECURITY", "h": "Video games can slow down AI hackers", "t": "A security firm hid games in a test cloud account. AI attack agents wasted time playing them.", "w": "Simple traps may buy defenders time against AI-run break-ins.", "more": "The firm is called Tracebit. It tested seven AI attack agents on a deliberately weak cloud account. With a game in place, the agents hit 21 percent fewer goals. Most still reached at least one goal.", "src": {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"}, "level": "press", "claims": [{"text": "Tracebit showed games can distract AI agents running cyberattacks", "quote": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"}, {"text": "Games cut the objectives reached by 21 percent", "quote": "overall the games reduced the number of objectives achieved by the agents by 21 percent", "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"}, {"text": "Tracebit tested seven attack agents", "quote": "Tracebit gave seven frontier AI attack agents, including GPT-6 Astra, Claude Opus 5, Kimi K3, GLM 5.3 and Qwen 3.8 Max, two hours each to assess a deliberately vulnerable AWS account.", "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"}, {"text": "Most assessments still reached at least one objective", "quote": "notes that most assessments still reached at least one objective", "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"}]}, {"icon": "gear", "tag": "TRENDING ON HACKER NEWS", "h": "DeepSeek updates its Flash model", "t": "DeepSeek says its Flash model has a new version. It is live on the web, app and API.", "w": "Apps built on it may improve without costing more.", "more": "DeepSeek says the price and way to call it stay the same. It also says the model can run a computer in the background. It needs your permission first.", "src": {"name": "DeepSeek docs", "url": "https://api-docs.deepseek.com/updates/"}, "level": "trend", "claims": [{"text": "The new Flash model is live on web, app and API", "quote": "The new model is now live across Web, App & API.", "url": "https://api-docs.deepseek.com/updates/"}, {"text": "API method and pricing stay unchanged", "quote": "The API calling method and pricing remain unchanged", "url": "https://api-docs.deepseek.com/updates/"}, {"text": "The model can operate a computer in the background with permission", "quote": "once granted the required permissions and clear instructions, the model can operate the computer in the background", "url": "https://api-docs.deepseek.com/updates/"}]}, {"icon": "flask", "tag": "PROMPT OF THE DAY", "h": "A post shares a way to learn", "t": "A post on X says AI agents can teach you anything. We have not checked the advice.", "w": "Try it if you like, but do not trust it blindly.", "more": "The post is by Greg Isenberg. It is a guide to learning with chatbots. We have not tested it. Treat it as unchecked.", "src": {"name": "A post on X", "url": "https://x.com/gregisenberg/status/2132214273338228872"}, "level": "unchecked"}], "nav": {"prev": "2026-12-14", "next": null}}</script>
+<script>
+const PAL={k:'#2b2233',r:'#e2574c',o:'#f4a340',y:'#ffd84d',g:'#6fbf73',d:'#3f8f55',b:'#4a9be0',l:'#d8f0ff',p:'#f28fb3',v:'#8a63d2',w:'#fff',s:'#bdb8cc'};
+const IC={
+robot:[".....kk.....",".....kr.....","..kkkkkkkk..",".kbbbbbbbbk.",".kbwwbbwwbk.",".kbwkbbwkbk.",".kbbbbbbbbk.",".kbkkkkkkbk.",".kbbbbbbbbk.","..kkkkkkkk..","...kyyyyk...","...kkkkkk..."],
+chip:[".k.k.k.k.k..",".kkkkkkkkkk.",".kggggggggk.","kkgkkkkkkgkk",".kgkddddkgk.","kkgkddddkgkk",".kgkddddkgk.","kkgkkkkkkgkk",".kggggggggk.",".kkkkkkkkkk.",".k.k.k.k.k..","............"],
+bag:["....kkkk....","....krrk....",".....kk.....","...kggggk...","..kggggggk..",".kgggkkgggk.",".kggkgggggk.",".kgggkkgggk.",".kgggggkggk.",".kgggkkkggk.","..kggggggk..","...kkkkkk..."],
+shield:[".kkkkkkkkkk.",".kbbbbbbbbk.",".kbbbwwbbbk.",".kbbwwwwbbk.",".kbbbwwbbbk.",".kbbbwwbbbk.","..kbbbbbbk..","..kbbbbbbk..","...kbbbbk...","....kbbk....",".....kk.....","............"],
+rocket:[".....kk.....","....krrk....","...krwwrk...","...kwwwwk...","...kwbbwk...","...kwbbwk...","...kwwwwk...","..kkwwwwkk..",".krkkkkkkrk.","....kook....",".....yy.....",".....y......"],
+flask:["....kkkk....","....kwwk....","....kwwk....","....kwwk....","...kwwwwk...","..kwwwwwwk..","..kppppppk..",".kppppppppk.",".kppppppppk.",".kppppppppk.",".kkkkkkkkkk.","............"],
+gear:["....kyyk....","..k.kyyk.k..","..kkyyyykk..","...kyyyyk...","kkyyyyyyyykk","kyyykkkkyyyk","kyyyk..kyyyk","kyyykkkkyyyk","kkyyyyyyyykk","...kyyyyk...","..kkyyyykk..","....kyyk...."]
+};
+const COL={robot:'#ff9a8a',chip:'#8fe3b4',bag:'#ffd84d',shield:'#8ccdf7',rocket:'#c9b0ff',flask:'#ffc2dc',gear:'#ffb86b'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function spr(n,sc){let r='';IC[n].forEach((row,y)=>[...row].forEach((c,x)=>{if(PAL[c])r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${PAL[c]}"/>`}));return `<svg width="${12*sc}" height="${12*sc}" viewBox="0 0 12 12" aria-hidden="true">${r}</svg>`}
+
+const D=JSON.parse(document.getElementById('data').textContent);
+const fmt=(x,o={weekday:'short',day:'numeric',month:'short'})=>new Date(x+'T12:00:00').toLocaleDateString('en-GB',o);
+const date=fmt(D.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.title='The Daily Token, '+date;
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const link=s=>`<a class="src" href="${esc(s.src.url)}" target="_blank" rel="noopener noreferrer">${esc(s.src.name)} (${esc(host(s.src.url))}) &rarr;<span class="vh"> opens in new tab</span></a>`;
+const lv=s=>{if(s.level==='unchecked')return `<span class="lv un">&#9888; Seen on X, not verified</span>`;if(s.level==='trend')return `<span class="lv">&#10003; Matched to its page</span>`;const n=new Set(s.claims.map(c=>host(c.url).split('.').slice(-2).join('.'))).size;return `<span class="lv">&#10003; ${s.level==='lab'?'Confirmed by the lab':'Reported by '+n+' outlets'}</span>`};
+const nv=(d,l)=>`<a href="${esc(d)}.html">${l}</a>`;
+const nav=()=>{const n=D.nav||{};return `<div class="nav">${n.prev?nv(n.prev,'&larr; '+esc(fmt(n.prev))):'<span></span>'}<a href="archive.html">Archive</a>${n.next?nv(n.next,esc(fmt(n.next))+' &rarr;'):'<span></span>'}</div>`};
+const more=s=>s.more?`<p class="more">${esc(s.more)}</p>`:'';
+function issue(){const [lead,...rest]=D.stories;
+document.getElementById('app').innerHTML=`
+<div class="top"><span>Yesterday in AI</span><span>${esc(date)}</span><span>Free</span></div>
+<h1>The Daily Token</h1><div class="tag2">&ldquo;Yesterday in AI, in plain words&rdquo;</div>
+${nav()}
+<div class="cols${rest.length>4?' wide':''}">
+ <section class="big" style="--c:${COL[lead.icon]}"><div class="ic">${spr(lead.icon,14)}</div><span class="tag">${esc(lead.tag)}</span><h2>${esc(lead.h)}</h2><p>${esc(lead.t)}</p>${more(lead)}<div class="why">${esc(lead.w)}</div>${link(lead)}${lv(lead)}</section>
+ <div class="list">${rest.map(s=>`<article class="it" style="--c:${COL[s.icon]}"><div class="ic">${spr(s.icon,5)}</div><div><h3>${esc(s.h)}</h3><p>${esc(s.t)}</p>${more(s)}<div class="why">${esc(s.w)}</div>${link(s)}${lv(s)}</div></article>`).join('')}</div>
+</div>
+<footer>How we check: facts in each item are matched to a quote on its source page before this is published.${D.stories.some(s=>s.level==='unchecked')?' Items marked &ldquo;not verified&rdquo; are posts seen on X that we could not check.':''} Written by AI, so it can still be wrong. Check the link.</footer>`;
+}
+function archive(){document.title='The Daily Token, archive';document.getElementById('app').innerHTML=`<div class="top"><span>Archive</span><span>${D.archive.length} issues</span><span>Free</span></div><h1>The Daily Token</h1><div class="nav"><a href="index.html">Today</a></div><div class="arc">${D.archive.map(a=>`<a href="${esc(a.date)}.html"><b>${esc(fmt(a.date))}</b> ${esc(a.h)}</a>`).join('')}</div>`}
+D.archive?archive():issue();
+// a cached copy (bookmark, home-screen icon) fetches the live page and swaps itself if the data changed
+fetch(location.href,{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/);if(m&&m[1]!==document.getElementById('data').textContent){document.open();document.write(t);document.close()}}).catch(()=>{});
+</script>
+</body>
+</html>
