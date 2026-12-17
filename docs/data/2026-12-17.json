@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-17",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Google's Titanium is an AI for cyber defense",
+   "t": "Google calls Titanium its frontier cybersecurity model. It can find deep logic flaws in real code.",
+   "w": "It may help defenders find flaws before attackers do.",
+   "more": "Google calls Titanium its frontier cybersecurity model. It can find deep logic flaws and unknown holes in real code. Fairwind Beacon is a new tier for critical infrastructure defense. Access to that tier is limited to vetted organizations.",
+   "src": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Titanium is Google's frontier cybersecurity model",
+     "quote": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "text": "It can find deep logic flaws and zero-day holes",
+     "quote": "Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "text": "Fairwind Beacon is a new tier for infrastructure defense",
+     "quote": "Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "text": "Access is limited to vetted organizations",
+     "quote": "Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security standards.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "NEW TOOL",
+   "h": "OpenAI's Skydive can use your Mac",
+   "t": "OpenAI's Skydive is in the ChatGPT desktop app for macOS. It can see your screen, click and type.",
+   "w": "An AI helper can now work inside your computer apps.",
+   "more": "OpenAI calls Skydive a new way to use your computer. It turns words into actions. You reach it through the ChatGPT desktop app for macOS.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Skydive turns words into actions",
+     "quote": "Skydive is a new interface for your computer that turns words into actions.",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "text": "It sees the screen and can click, type and navigate",
+     "quote": "With Skydive, you can see what's on your screen and click, type, and navigate through your apps on your desktop.",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "text": "It is in the ChatGPT desktop app for macOS",
+     "quote": "You can access Skydive through the ChatGPT desktop app for macOS.",
+     "url": "https://openai.com/index/meet-skydive/"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "ROBOTS",
+   "h": "Anthropic details a standard for AI-run devices",
+   "t": "Anthropic's post describes MHS. It lets AI agents operate physical devices.",
+   "w": "AI helpers may one day run machines, not only apps.",
+   "more": "The standard is called MHS. An agent could coordinate robots and cameras on a factory floor. Arm's work also reaches devices with little memory and power. Partners are testing and refining it now.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "MHS lets AI agents operate physical devices",
+     "quote": "MHS is a specification that allows AI agents to safely operate physical devices.",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "text": "An agent could coordinate robots and cameras from different makers",
+     "quote": "On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers.",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "text": "Arm's work reaches small devices",
+     "quote": "Arm’s work also extends to devices with limited memory and power.",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "text": "It is a research preview tested with partners",
+     "quote": "During the research preview, we’re testing and refining MHS with partners.",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SAFETY",
+   "h": "AI firms act against a recruitment scheme",
+   "t": "Anthropic, OpenAI and Meta banned accounts tied to a deceptive operation. Anthropic says it used Claude to build software.",
+   "w": "It shows that AI tools can be misused.",
+   "more": "Anthropic says the actors used Claude to build the operation's software. At least 61 people were processed for visas. At least 15 were recorded as having arrived in Russia. Anthropic has not directly contacted the people targeted.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Three firms banned or suspended accounts",
+     "quote": "Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "Actors used Claude to build the software",
+     "quote": "The actors used Claude to build and help maintain the operation’s software systems.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "61 processed for visas, 15 arrived in Russia",
+     "quote": "At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "Anthropic has not contacted targeted people",
+     "quote": "Anthropic has not directly contacted any individuals targeted by this operation.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    }
+   ]
+  }
+ ]
+}
