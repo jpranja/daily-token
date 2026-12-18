@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-18",
+ "stories": [
+  {
+   "icon": "rocket",
+   "tag": "OPEN MODELS",
+   "h": "Mistral releases two new open-weight AI models",
+   "t": "Mistral shared previews of two new models, Nano and Flash. Nano can run on a single NVIDIA Hopper GPU.",
+   "w": "More people may be able to run capable AI themselves.",
+   "more": "Mistral calls both models previews. Nano can also be used through the company's API. The previews come under an open-weight license. Flash is said to match models from DeepSeek, GLM and Qwen.",
+   "src": {
+    "name": "Mistral",
+    "url": "https://mistral.ai/news/mistral-5"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Mistral announced previews of Mistral 5 Nano and Flash",
+     "quote": "We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks.",
+     "url": "https://mistral.ai/news/mistral-5"
+    },
+    {
+     "text": "Nano runs on one NVIDIA Hopper GPU or through the API",
+     "quote": "available for you to run on a single NVIDIA Hopper GPU, or consume via our API",
+     "url": "https://mistral.ai/news/mistral-5"
+    },
+    {
+     "text": "Flash is even smarter",
+     "quote": "Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen",
+     "url": "https://mistral.ai/news/mistral-5"
+    },
+    {
+     "text": "Previews come under an open-weight license",
+     "quote": "with previews available today under a flexible open-weight license",
+     "url": "https://mistral.ai/news/mistral-5"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SAFETY",
+   "h": "Anthropic disrupted a Russian recruitment scheme",
+   "t": "Anthropic banned accounts used to recruit foreigners to fight for Russia. The job offers were deceptive.",
+   "w": "Some job offers abroad are deceptive, so check them carefully.",
+   "more": "Anthropic's systems flagged one account in September. The team then found a larger operation. It targeted job seekers in low-income countries. Recruits were meant to become frontline soldiers.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "An account was flagged in September",
+     "quote": "In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "The offers were deceptive",
+     "quote": "The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "It targeted job seekers in low-income countries",
+     "quote": "The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "Anthropic banned the account",
+     "quote": "We banned the account, which had been active for about three and a half months.",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+     "text": "Accounts were part of a larger recruitment operation",
+     "quote": "it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    }
+   ]
+  }
+ ]
+}
