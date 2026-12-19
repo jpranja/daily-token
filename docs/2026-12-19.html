@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Token</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito:wght@700;900&family=Playfair+Display:wght@800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#2b2233;--bg:#e9e6df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:'Nunito',system-ui,sans-serif;color:var(--k);padding:16px 12px 40px}
+svg{display:block;shape-rendering:crispEdges}
+#app{max-width:1040px;margin:0 auto;background:#f6ecd2;border:6px double var(--k);padding:20px 24px 26px;font-family:'Lora',serif;box-shadow:10px 10px 0 #2b223322}
+.top{display:flex;justify-content:space-between;gap:8px;font:800 12px 'Nunito';letter-spacing:.1em;text-transform:uppercase;border-bottom:3px double var(--k);padding-bottom:5px}
+h1{font:700 clamp(40px,9vw,84px)/1 'UnifrakturCook',serif;text-align:center;margin:8px 0 2px}
+.tag2{text-align:center;font:italic 700 15px 'Lora';border-top:1px solid var(--k);border-bottom:3px double var(--k);padding:4px;margin-bottom:16px}
+.tag{font:700 10px/1 'Nunito';letter-spacing:.14em;background:var(--k);color:#fff;padding:5px 7px;display:inline-block}
+.why{font-weight:900;font-size:15px;background:#fffc;border:3px solid var(--k);padding:5px 9px;margin-top:8px;display:inline-block}
+.why::before{content:"So: "}
+.src{display:inline-block;margin-top:8px;margin-left:8px;font:800 13px 'Nunito';color:var(--k)}
+.cols{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.cols.wide{grid-template-columns:1fr}.cols.wide .list{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.big{background:var(--c);border:4px solid var(--k);padding:16px;text-align:center}
+.big .ic{display:flex;justify-content:center;margin-bottom:8px}
+.big h2{font:800 clamp(26px,4vw,38px)/1.05 'Playfair Display',serif;margin:8px 0}
+.big p{font-size:17px;line-height:1.4;font-weight:500}
+.list{display:flex;flex-direction:column;gap:12px}
+.it{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid var(--k);padding-bottom:10px}
+.it .ic{background:var(--c);border:3px solid var(--k);padding:4px;flex:none}
+.it h3{font:800 18px/1.1 'Playfair Display',serif;margin-bottom:3px}
+.it p{font-size:14.5px;line-height:1.3}
+.more{font-size:14px;line-height:1.35;margin-top:6px}
+.big .more{font-size:16px}
+.it .why{font-size:13px;padding:3px 7px;margin-top:5px}
+.it .src{font-size:12px;margin-left:6px}
+footer{margin-top:16px;border-top:3px double var(--k);padding-top:8px;font:700 12px 'Nunito';text-align:center}
+.nav{display:flex;justify-content:space-between;gap:8px;font:800 13px 'Nunito';margin:-6px 0 14px}.nav a{color:var(--k)}.nav a:hover{background:var(--k);color:#fff}
+.arc{display:flex;flex-direction:column;gap:8px}.arc a{color:var(--k);text-decoration:none;border:3px solid var(--k);background:#fffaf0;padding:8px 10px;font:700 15px 'Lora'}.arc a:hover{background:#ffd84d}.arc b{font:900 13px 'Nunito';margin-right:8px}
+.lv{display:inline-block;margin:8px 0 0 8px;font:800 11px 'Nunito';letter-spacing:.06em;text-transform:uppercase;color:#1d6b3a}
+.lv.un{color:#a4471f}
+.vh{position:absolute;left:-9999px}
+@media(max-width:720px){#app{padding:14px}.cols,.cols.wide .list{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main id="app"></main>
+<script id="data" type="application/json">{"date": "2026-12-19", "stories": [{"icon": "robot", "tag": "BIG STORY", "h": "ChatGPT can now watch through your camera", "t": "OpenAI added live video to ChatGPT voice chats. It can see and answer while you talk.", "w": "Paid users can point a phone at a problem and get help.", "more": "OpenAI calls the new voice model GPT‑Live‑1.2. It also lets ChatGPT look at your phone screen. It is the default voice model for paid plans. Developers can use it too.", "src": {"name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, "level": "lab", "claims": [{"text": "GPT-Live-1.2 lets ChatGPT listen, speak and see at once", "quote": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, {"text": "It is the default voice model for paid plans, with video and screen sharing on phones", "quote": "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, {"text": "Developers can use it in the API", "quote": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}]}, {"icon": "rocket", "tag": "LAUNCH", "h": "Google launches Gemini Helium, a cheaper fast model", "t": "Google released a fast model for everyday tasks. Google says it uses over 40% fewer tokens by default.", "w": "Apps built on it may get faster or cheaper.", "more": "Google says Helium has lower latency and cost than Hydrogen. Developers can build with it in the Gemini API. Pro and Ultra subscribers get it in AI Mode.", "src": {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, "level": "lab", "claims": [{"text": "Google introduced Gemini Helium for high-volume work and everyday tasks", "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"text": "Helium matches Hydrogen's score using over 40% fewer output tokens", "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"text": "Helium has lower latency and cost than Hydrogen", "quote": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"text": "Developers can build with it in the API", "quote": "It is rolling out today in the Gemini API", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"text": "Pro and Ultra subscribers get AI Mode access", "quote": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}]}, {"icon": "flask", "tag": "SCIENCE", "h": "Anthropic shares biology ideas found by Claude", "t": "Claude agents searched public genomics data for patterns. Anthropic put the most promising ideas in an open catalog.", "w": "Outside scientists can apply for money to test them.", "more": "Anthropic calls them conjectures, not proven facts. They are not yet confirmed by experiment. Anthropic is also offering grants to scientists who test them.", "src": {"name": "Anthropic", "url": "https://www.anthropic.com/conjectures"}, "level": "lab", "claims": [{"text": "Anthropic shares a curated catalog of Claude's candidate discoveries", "quote": "We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.", "url": "https://www.anthropic.com/conjectures"}, {"text": "Conjectures are strongly supported but not confirmed by experiment", "quote": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment.", "url": "https://www.anthropic.com/conjectures"}, {"text": "Anthropic is starting a grant program", "quote": "We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.", "url": "https://www.anthropic.com/conjectures"}, {"text": "Agents analyzed public genomics data", "quote": "The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team.", "url": "https://www.anthropic.com/conjectures"}]}, {"icon": "robot", "tag": "NEW FEATURE", "h": "Claude can now type for you by voice", "t": "A new Claude feature types what you say into other apps. It works on Mac, Windows and Linux.", "w": "You can dictate text instead of typing it.", "more": "Anthropic calls it quick write and it is in beta. Anthropic says your audio is not stored. Your requests and cleaned-up dictations are saved as text. It does not work in terminals or password fields.", "src": {"name": "Claude", "url": "https://claude.com/resources/articles/talk-instead-of-type"}, "level": "press", "claims": [{"text": "Anthropic launched quick write in beta", "quote": "Today, we’re launching quick write in beta in the Claude desktop app.", "url": "https://claude.com/resources/articles/talk-instead-of-type"}, {"text": "Audio is not stored", "quote": "Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text", "url": "https://claude.com/resources/articles/talk-instead-of-type"}, {"text": "It works in other apps on Windows, Mac and Linux", "quote": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux", "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"}, {"text": "It does not work in terminals or password fields", "quote": "It doesn’t work in terminals or password fields.", "url": "https://claude.com/resources/articles/talk-instead-of-type"}]}, {"icon": "gear", "tag": "NEW FEATURE", "h": "OpenAI's Skydive computer helper reaches Windows", "t": "OpenAI's Skydive turns your words into computer actions. It is now in the ChatGPT Windows app.", "w": "You can tell your PC what to do instead of clicking.", "more": "Skydive first launched on Mac for Pro users outside Europe. It can see your screen and click for you.", "src": {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive/"}, "level": "lab", "claims": [{"text": "Skydive turns words into actions on your computer", "quote": "Skydive is a new interface for your computer that turns words into actions.", "url": "https://openai.com/index/meet-skydive/"}, {"text": "Skydive is now in the Windows ChatGPT app", "quote": "Skydive is now available in the ChatGPT desktop app for Windows.", "url": "https://openai.com/index/meet-skydive/"}, {"text": "It first launched on Mac for Pro users", "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland", "url": "https://openai.com/index/meet-skydive/"}, {"text": "It can see the screen and click and type", "quote": "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.", "url": "https://openai.com/index/meet-skydive/"}]}, {"icon": "flask", "tag": "PROMPT OF THE DAY", "h": "A post pushes an AI money-finder prompt", "t": "A post on X says to give an article to ChatGPT. It asks the AI to spot money chances you miss.", "w": "Treat it as a rumour. We have not checked it.", "more": "The post says the prompt uses what the AI knows about you. We have not tested the claim. Results will differ for each person.", "src": {"name": "A post on X", "url": "https://x.com/Layton_Gott/status/2133036340287545776"}, "level": "unchecked"}, {"icon": "flask", "tag": "PROMPT OF THE DAY", "h": "A post shares a prompt to get recommended", "t": "A post on X shares a prompt for ChatGPT visibility. It claims big results.", "w": "The post's claim is unproven. We have not checked it.", "more": "The post says it will be deleted soon. We have not tested it. Do not trust it blindly.", "src": {"name": "A post on X", "url": "https://x.com/spreadjam/status/2133683661899960731"}, "level": "unchecked"}], "nav": {"prev": "2026-12-18", "next": null}}</script>
+<script>
+const PAL={k:'#2b2233',r:'#e2574c',o:'#f4a340',y:'#ffd84d',g:'#6fbf73',d:'#3f8f55',b:'#4a9be0',l:'#d8f0ff',p:'#f28fb3',v:'#8a63d2',w:'#fff',s:'#bdb8cc'};
+const IC={
+robot:[".....kk.....",".....kr.....","..kkkkkkkk..",".kbbbbbbbbk.",".kbwwbbwwbk.",".kbwkbbwkbk.",".kbbbbbbbbk.",".kbkkkkkkbk.",".kbbbbbbbbk.","..kkkkkkkk..","...kyyyyk...","...kkkkkk..."],
+chip:[".k.k.k.k.k..",".kkkkkkkkkk.",".kggggggggk.","kkgkkkkkkgkk",".kgkddddkgk.","kkgkddddkgkk",".kgkddddkgk.","kkgkkkkkkgkk",".kggggggggk.",".kkkkkkkkkk.",".k.k.k.k.k..","............"],
+bag:["....kkkk....","....krrk....",".....kk.....","...kggggk...","..kggggggk..",".kgggkkgggk.",".kggkgggggk.",".kgggkkgggk.",".kgggggkggk.",".kgggkkkggk.","..kggggggk..","...kkkkkk..."],
+shield:[".kkkkkkkkkk.",".kbbbbbbbbk.",".kbbbwwbbbk.",".kbbwwwwbbk.",".kbbbwwbbbk.",".kbbbwwbbbk.","..kbbbbbbk..","..kbbbbbbk..","...kbbbbk...","....kbbk....",".....kk.....","............"],
+rocket:[".....kk.....","....krrk....","...krwwrk...","...kwwwwk...","...kwbbwk...","...kwbbwk...","...kwwwwk...","..kkwwwwkk..",".krkkkkkkrk.","....kook....",".....yy.....",".....y......"],
+flask:["....kkkk....","....kwwk....","....kwwk....","....kwwk....","...kwwwwk...","..kwwwwwwk..","..kppppppk..",".kppppppppk.",".kppppppppk.",".kppppppppk.",".kkkkkkkkkk.","............"],
+gear:["....kyyk....","..k.kyyk.k..","..kkyyyykk..","...kyyyyk...","kkyyyyyyyykk","kyyykkkkyyyk","kyyyk..kyyyk","kyyykkkkyyyk","kkyyyyyyyykk","...kyyyyk...","..kkyyyykk..","....kyyk...."]
+};
+const COL={robot:'#ff9a8a',chip:'#8fe3b4',bag:'#ffd84d',shield:'#8ccdf7',rocket:'#c9b0ff',flask:'#ffc2dc',gear:'#ffb86b'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function spr(n,sc){let r='';IC[n].forEach((row,y)=>[...row].forEach((c,x)=>{if(PAL[c])r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${PAL[c]}"/>`}));return `<svg width="${12*sc}" height="${12*sc}" viewBox="0 0 12 12" aria-hidden="true">${r}</svg>`}
+
+const D=JSON.parse(document.getElementById('data').textContent);
+const fmt=(x,o={weekday:'short',day:'numeric',month:'short'})=>new Date(x+'T12:00:00').toLocaleDateString('en-GB',o);
+const date=fmt(D.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.title='The Daily Token, '+date;
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const link=s=>`<a class="src" href="${esc(s.src.url)}" target="_blank" rel="noopener noreferrer">${esc(s.src.name)} (${esc(host(s.src.url))}) &rarr;<span class="vh"> opens in new tab</span></a>`;
+const lv=s=>{if(s.level==='unchecked')return `<span class="lv un">&#9888; Seen on X, not verified</span>`;if(s.level==='trend')return `<span class="lv">&#10003; Matched to its page</span>`;const n=new Set(s.claims.map(c=>host(c.url).split('.').slice(-2).join('.'))).size;return `<span class="lv">&#10003; ${s.level==='lab'?'Confirmed by the lab':'Reported by '+n+' outlets'}</span>`};
+const nv=(d,l)=>`<a href="${esc(d)}.html">${l}</a>`;
+const nav=()=>{const n=D.nav||{};return `<div class="nav">${n.prev?nv(n.prev,'&larr; '+esc(fmt(n.prev))):'<span></span>'}<a href="archive.html">Archive</a>${n.next?nv(n.next,esc(fmt(n.next))+' &rarr;'):'<span></span>'}</div>`};
+const more=s=>s.more?`<p class="more">${esc(s.more)}</p>`:'';
+function issue(){const [lead,...rest]=D.stories;
+document.getElementById('app').innerHTML=`
+<div class="top"><span>Yesterday in AI</span><span>${esc(date)}</span><span>Free</span></div>
+<h1>The Daily Token</h1><div class="tag2">&ldquo;Yesterday in AI, in plain words&rdquo;</div>
+${nav()}
+<div class="cols${rest.length>4?' wide':''}">
+ <section class="big" style="--c:${COL[lead.icon]}"><div class="ic">${spr(lead.icon,14)}</div><span class="tag">${esc(lead.tag)}</span><h2>${esc(lead.h)}</h2><p>${esc(lead.t)}</p>${more(lead)}<div class="why">${esc(lead.w)}</div>${link(lead)}${lv(lead)}</section>
+ <div class="list">${rest.map(s=>`<article class="it" style="--c:${COL[s.icon]}"><div class="ic">${spr(s.icon,5)}</div><div><h3>${esc(s.h)}</h3><p>${esc(s.t)}</p>${more(s)}<div class="why">${esc(s.w)}</div>${link(s)}${lv(s)}</div></article>`).join('')}</div>
+</div>
+<footer>How we check: facts in each item are matched to a quote on its source page before this is published.${D.stories.some(s=>s.level==='unchecked')?' Items marked &ldquo;not verified&rdquo; are posts seen on X that we could not check.':''} Written by AI, so it can still be wrong. Check the link.</footer>`;
+}
+function archive(){document.title='The Daily Token, archive';document.getElementById('app').innerHTML=`<div class="top"><span>Archive</span><span>${D.archive.length} issues</span><span>Free</span></div><h1>The Daily Token</h1><div class="nav"><a href="index.html">Today</a></div><div class="arc">${D.archive.map(a=>`<a href="${esc(a.date)}.html"><b>${esc(fmt(a.date))}</b> ${esc(a.h)}</a>`).join('')}</div>`}
+D.archive?archive():issue();
+// a cached copy (bookmark, home-screen icon) fetches the live page and swaps itself if the data changed
+fetch(location.href,{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/);if(m&&m[1]!==document.getElementById('data').textContent){document.open();document.write(t);document.close()}}).catch(()=>{});
+</script>
+</body>
+</html>

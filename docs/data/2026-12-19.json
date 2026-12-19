@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-19",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "ChatGPT can now watch through your camera",
+   "t": "OpenAI added live video to ChatGPT voice chats. It can see and answer while you talk.",
+   "w": "Paid users can point a phone at a problem and get help.",
+   "more": "OpenAI calls the new voice model GPT‑Live‑1.2. It also lets ChatGPT look at your phone screen. It is the default voice model for paid plans. Developers can use it too.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "GPT-Live-1.2 lets ChatGPT listen, speak and see at once",
+     "quote": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models.",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "text": "It is the default voice model for paid plans, with video and screen sharing on phones",
+     "quote": "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "text": "Developers can use it in the API",
+     "quote": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities.",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ]
+  },
+  {
+   "icon": "rocket",
+   "tag": "LAUNCH",
+   "h": "Google launches Gemini Helium, a cheaper fast model",
+   "t": "Google released a fast model for everyday tasks. Google says it uses over 40% fewer tokens by default.",
+   "w": "Apps built on it may get faster or cheaper.",
+   "more": "Google says Helium has lower latency and cost than Hydrogen. Developers can build with it in the Gemini API. Pro and Ultra subscribers get it in AI Mode.",
+   "src": {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Google introduced Gemini Helium for high-volume work and everyday tasks",
+     "quote": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "text": "Helium matches Hydrogen's score using over 40% fewer output tokens",
+     "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "text": "Helium has lower latency and cost than Hydrogen",
+     "quote": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "text": "Developers can build with it in the API",
+     "quote": "It is rolling out today in the Gemini API",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "text": "Pro and Ultra subscribers get AI Mode access",
+     "quote": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "SCIENCE",
+   "h": "Anthropic shares biology ideas found by Claude",
+   "t": "Claude agents searched public genomics data for patterns. Anthropic put the most promising ideas in an open catalog.",
+   "w": "Outside scientists can apply for money to test them.",
+   "more": "Anthropic calls them conjectures, not proven facts. They are not yet confirmed by experiment. Anthropic is also offering grants to scientists who test them.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/conjectures"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic shares a curated catalog of Claude's candidate discoveries",
+     "quote": "We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research.",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "text": "Conjectures are strongly supported but not confirmed by experiment",
+     "quote": "We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment.",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "text": "Anthropic is starting a grant program",
+     "quote": "We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "text": "Agents analyzed public genomics data",
+     "quote": "The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team.",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ]
+  },
+  {
+   "icon": "robot",
+   "tag": "NEW FEATURE",
+   "h": "Claude can now type for you by voice",
+   "t": "A new Claude feature types what you say into other apps. It works on Mac, Windows and Linux.",
+   "w": "You can dictate text instead of typing it.",
+   "more": "Anthropic calls it quick write and it is in beta. Anthropic says your audio is not stored. Your requests and cleaned-up dictations are saved as text. It does not work in terminals or password fields.",
+   "src": {
+    "name": "Claude",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Anthropic launched quick write in beta",
+     "quote": "Today, we’re launching quick write in beta in the Claude desktop app.",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+     "text": "Audio is not stored",
+     "quote": "Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+     "text": "It works in other apps on Windows, Mac and Linux",
+     "quote": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+     "text": "It does not work in terminals or password fields",
+     "quote": "It doesn’t work in terminals or password fields.",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    }
+   ]
+  },
+  {
+   "icon": "gear",
+   "tag": "NEW FEATURE",
+   "h": "OpenAI's Skydive computer helper reaches Windows",
+   "t": "OpenAI's Skydive turns your words into computer actions. It is now in the ChatGPT Windows app.",
+   "w": "You can tell your PC what to do instead of clicking.",
+   "more": "Skydive first launched on Mac for Pro users outside Europe. It can see your screen and click for you.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Skydive turns words into actions on your computer",
+     "quote": "Skydive is a new interface for your computer that turns words into actions.",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "text": "Skydive is now in the Windows ChatGPT app",
+     "quote": "Skydive is now available in the ChatGPT desktop app for Windows.",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "text": "It first launched on Mac for Pro users",
+     "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "text": "It can see the screen and click and type",
+     "quote": "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop.",
+     "url": "https://openai.com/index/meet-skydive/"
+    }
+   ]
+  },
+  {
+   "icon": "flask",
+   "tag": "PROMPT OF THE DAY",
+   "h": "A post pushes an AI money-finder prompt",
+   "t": "A post on X says to give an article to ChatGPT. It asks the AI to spot money chances you miss.",
+   "w": "Treat it as a rumour. We have not checked it.",
+   "more": "The post says the prompt uses what the AI knows about you. We have not tested the claim. Results will differ for each person.",
+   "src": {
+    "name": "A post on X",
+    "url": "https://x.com/Layton_Gott/status/2133036340287545776"
+   },
+   "level": "unchecked"
+  },
+  {
+   "icon": "flask",
+   "tag": "PROMPT OF THE DAY",
+   "h": "A post shares a prompt to get recommended",
+   "t": "A post on X shares a prompt for ChatGPT visibility. It claims big results.",
+   "w": "The post's claim is unproven. We have not checked it.",
+   "more": "The post says it will be deleted soon. We have not tested it. Do not trust it blindly.",
+   "src": {
+    "name": "A post on X",
+    "url": "https://x.com/spreadjam/status/2133683661899960731"
+   },
+   "level": "unchecked"
+  }
+ ]
+}
