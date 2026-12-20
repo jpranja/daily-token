@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Token</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito:wght@700;900&family=Playfair+Display:wght@800&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#2b2233;--bg:#e9e6df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:'Nunito',system-ui,sans-serif;color:var(--k);padding:16px 12px 40px}
+svg{display:block;shape-rendering:crispEdges}
+#app{max-width:1040px;margin:0 auto;background:#f6ecd2;border:6px double var(--k);padding:20px 24px 26px;font-family:'Lora',serif;box-shadow:10px 10px 0 #2b223322}
+.top{display:flex;justify-content:space-between;gap:8px;font:800 12px 'Nunito';letter-spacing:.1em;text-transform:uppercase;border-bottom:3px double var(--k);padding-bottom:5px}
+h1{font:700 clamp(40px,9vw,84px)/1 'UnifrakturCook',serif;text-align:center;margin:8px 0 2px}
+.tag2{text-align:center;font:italic 700 15px 'Lora';border-top:1px solid var(--k);border-bottom:3px double var(--k);padding:4px;margin-bottom:16px}
+.tag{font:700 10px/1 'Nunito';letter-spacing:.14em;background:var(--k);color:#fff;padding:5px 7px;display:inline-block}
+.why{font-weight:900;font-size:15px;background:#fffc;border:3px solid var(--k);padding:5px 9px;margin-top:8px;display:inline-block}
+.why::before{content:"So: "}
+.src{display:inline-block;margin-top:8px;margin-left:8px;font:800 13px 'Nunito';color:var(--k)}
+.cols{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.cols.wide{grid-template-columns:1fr}.cols.wide .list{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px}
+.big{background:var(--c);border:4px solid var(--k);padding:16px;text-align:center}
+.big .ic{display:flex;justify-content:center;margin-bottom:8px}
+.big h2{font:800 clamp(26px,4vw,38px)/1.05 'Playfair Display',serif;margin:8px 0}
+.big p{font-size:17px;line-height:1.4;font-weight:500}
+.list{display:flex;flex-direction:column;gap:12px}
+.it{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid var(--k);padding-bottom:10px}
+.it .ic{background:var(--c);border:3px solid var(--k);padding:4px;flex:none}
+.it h3{font:800 18px/1.1 'Playfair Display',serif;margin-bottom:3px}
+.it p{font-size:14.5px;line-height:1.3}
+.more{font-size:14px;line-height:1.35;margin-top:6px}
+.big .more{font-size:16px}
+.it .why{font-size:13px;padding:3px 7px;margin-top:5px}
+.it .src{font-size:12px;margin-left:6px}
+footer{margin-top:16px;border-top:3px double var(--k);padding-top:8px;font:700 12px 'Nunito';text-align:center}
+.nav{display:flex;justify-content:space-between;gap:8px;font:800 13px 'Nunito';margin:-6px 0 14px}.nav a{color:var(--k)}.nav a:hover{background:var(--k);color:#fff}
+.arc{display:flex;flex-direction:column;gap:8px}.arc a{color:var(--k);text-decoration:none;border:3px solid var(--k);background:#fffaf0;padding:8px 10px;font:700 15px 'Lora'}.arc a:hover{background:#ffd84d}.arc b{font:900 13px 'Nunito';margin-right:8px}
+.lv{display:inline-block;margin:8px 0 0 8px;font:800 11px 'Nunito';letter-spacing:.06em;text-transform:uppercase;color:#1d6b3a}
+.lv.un{color:#a4471f}
+.vh{position:absolute;left:-9999px}
+@media(max-width:720px){#app{padding:14px}.cols,.cols.wide .list{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<main id="app"></main>
+<script id="data" type="application/json">{"date": "2026-12-20", "stories": [{"icon": "shield", "tag": "BIG STORY", "h": "Anthropic will block pretraining research", "t": "Anthropic says its next Opus model will not help with pretraining research. Pretraining is the first stage of building large language models.", "w": "In Anthropic's apps, blocked work moves to an older Claude model.", "more": "Anthropic published the plan on its own site. Work on models other than large language models is not targeted. Blocked work falls back to an earlier Claude model in its apps. Developers who use the API can opt in.", "src": {"name": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"}, "level": "lab", "claims": [{"text": "Starting with the next Opus model, Anthropic will block pretraining research", "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"}, {"text": "Work on models other than LLMs is not targeted", "quote": "Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren't targeted.", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"}, {"text": "Blocked work falls back to an earlier Claude model; API developers can opt in", "quote": "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"}]}, {"icon": "robot", "tag": "VOICE AI", "h": "ChatGPT voice chat adds live video", "t": "OpenAI added live video to ChatGPT voice chat. You can point your camera at furniture you are assembling.", "w": "The camera only runs when you turn on live video.", "more": "The new voice model is called GPT-Live-1.2. It is the default for Plus, Pro, Business and Enterprise users. Live video and screen sharing work on iOS and Android. OpenAI also says developers can use it in its API.", "src": {"name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, "level": "lab", "claims": [{"text": "GPT-Live-1.2 is the default voice model for paid plans, with live video and screen sharing on iOS and Android", "quote": "is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, {"text": "Camera is only active when you turn on live video", "quote": "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, {"text": "You can point your camera at furniture you are assembling", "quote": "you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}, {"text": "Developers can use GPT-Live-1.2 in the OpenAI API", "quote": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities.", "url": "https://openai.com/index/introducing-gpt-live-1-2/"}]}, {"icon": "rocket", "tag": "NEW TOOL", "h": "OpenAI launches Skydive to run your computer", "t": "OpenAI's Skydive turns your words into actions on your computer. It is built into the ChatGPT desktop app.", "w": "On Mac, Pro users in many regions can try it.", "more": "Skydive lives in the ChatGPT desktop app. It began on Mac for Pro users. On Mac, Business Premium users get it worldwide. A later update says it is now on Windows too.", "src": {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive/"}, "level": "lab", "claims": [{"text": "Skydive turns words into actions on your computer", "quote": "Skydive is a new interface for your computer that turns words into actions.", "url": "https://openai.com/index/meet-skydive/"}, {"text": "Mac rollout to Pro users outside the EEA, UK and Switzerland, and Business Premium users worldwide", "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.", "url": "https://openai.com/index/meet-skydive/"}, {"text": "Skydive is now available in the ChatGPT desktop app for Windows", "quote": "Skydive is now available in the ChatGPT desktop app for Windows.", "url": "https://openai.com/index/meet-skydive/"}]}, {"icon": "gear", "tag": "ROBOTS", "h": "Anthropic and Arm back a hardware standard", "t": "Anthropic and Arm are working on a standard called MHS. It lets AI helpers run physical devices safely.", "w": "AI helpers could run more kinds of devices, with safety limits.", "more": "MHS stands for Model Hardware Standard. It is still a research preview. Each device gets its own safety limits. Anthropic, Arm and HHMI Janelia plan to make it open source.", "src": {"name": "Anthropic", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"}, "level": "lab", "claims": [{"text": "MHS lets AI agents safely operate physical devices", "quote": "MHS is a specification that allows AI agents to safely operate physical devices.", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"}, {"text": "MHS is a research preview with safety limits per device", "quote": "MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device.", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"}, {"text": "Model Hardware Standard name, Arm and Anthropic partnership", "quote": "to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots.", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"}, {"text": "Plan to make it open source with Arm and HHMI Janelia", "quote": "Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents.", "url": "https://www.anthropic.com/news/model-hardware-standard-arm"}]}], "nav": {"prev": "2026-12-19", "next": null}}</script>
+<script>
+const PAL={k:'#2b2233',r:'#e2574c',o:'#f4a340',y:'#ffd84d',g:'#6fbf73',d:'#3f8f55',b:'#4a9be0',l:'#d8f0ff',p:'#f28fb3',v:'#8a63d2',w:'#fff',s:'#bdb8cc'};
+const IC={
+robot:[".....kk.....",".....kr.....","..kkkkkkkk..",".kbbbbbbbbk.",".kbwwbbwwbk.",".kbwkbbwkbk.",".kbbbbbbbbk.",".kbkkkkkkbk.",".kbbbbbbbbk.","..kkkkkkkk..","...kyyyyk...","...kkkkkk..."],
+chip:[".k.k.k.k.k..",".kkkkkkkkkk.",".kggggggggk.","kkgkkkkkkgkk",".kgkddddkgk.","kkgkddddkgkk",".kgkddddkgk.","kkgkkkkkkgkk",".kggggggggk.",".kkkkkkkkkk.",".k.k.k.k.k..","............"],
+bag:["....kkkk....","....krrk....",".....kk.....","...kggggk...","..kggggggk..",".kgggkkgggk.",".kggkgggggk.",".kgggkkgggk.",".kgggggkggk.",".kgggkkkggk.","..kggggggk..","...kkkkkk..."],
+shield:[".kkkkkkkkkk.",".kbbbbbbbbk.",".kbbbwwbbbk.",".kbbwwwwbbk.",".kbbbwwbbbk.",".kbbbwwbbbk.","..kbbbbbbk..","..kbbbbbbk..","...kbbbbk...","....kbbk....",".....kk.....","............"],
+rocket:[".....kk.....","....krrk....","...krwwrk...","...kwwwwk...","...kwbbwk...","...kwbbwk...","...kwwwwk...","..kkwwwwkk..",".krkkkkkkrk.","....kook....",".....yy.....",".....y......"],
+flask:["....kkkk....","....kwwk....","....kwwk....","....kwwk....","...kwwwwk...","..kwwwwwwk..","..kppppppk..",".kppppppppk.",".kppppppppk.",".kppppppppk.",".kkkkkkkkkk.","............"],
+gear:["....kyyk....","..k.kyyk.k..","..kkyyyykk..","...kyyyyk...","kkyyyyyyyykk","kyyykkkkyyyk","kyyyk..kyyyk","kyyykkkkyyyk","kkyyyyyyyykk","...kyyyyk...","..kkyyyykk..","....kyyk...."]
+};
+const COL={robot:'#ff9a8a',chip:'#8fe3b4',bag:'#ffd84d',shield:'#8ccdf7',rocket:'#c9b0ff',flask:'#ffc2dc',gear:'#ffb86b'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function spr(n,sc){let r='';IC[n].forEach((row,y)=>[...row].forEach((c,x)=>{if(PAL[c])r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${PAL[c]}"/>`}));return `<svg width="${12*sc}" height="${12*sc}" viewBox="0 0 12 12" aria-hidden="true">${r}</svg>`}
+
+const D=JSON.parse(document.getElementById('data').textContent);
+const fmt=(x,o={weekday:'short',day:'numeric',month:'short'})=>new Date(x+'T12:00:00').toLocaleDateString('en-GB',o);
+const date=fmt(D.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+document.title='The Daily Token, '+date;
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const link=s=>`<a class="src" href="${esc(s.src.url)}" target="_blank" rel="noopener noreferrer">${esc(s.src.name)} (${esc(host(s.src.url))}) &rarr;<span class="vh"> opens in new tab</span></a>`;
+const lv=s=>{if(s.level==='unchecked')return `<span class="lv un">&#9888; Seen on X, not verified</span>`;if(s.level==='trend')return `<span class="lv">&#10003; Matched to its page</span>`;const n=new Set(s.claims.map(c=>host(c.url).split('.').slice(-2).join('.'))).size;return `<span class="lv">&#10003; ${s.level==='lab'?'Confirmed by the lab':'Reported by '+n+' outlets'}</span>`};
+const nv=(d,l)=>`<a href="${esc(d)}.html">${l}</a>`;
+const nav=()=>{const n=D.nav||{};return `<div class="nav">${n.prev?nv(n.prev,'&larr; '+esc(fmt(n.prev))):'<span></span>'}<a href="archive.html">Archive</a>${n.next?nv(n.next,esc(fmt(n.next))+' &rarr;'):'<span></span>'}</div>`};
+const more=s=>s.more?`<p class="more">${esc(s.more)}</p>`:'';
+function issue(){const [lead,...rest]=D.stories;
+document.getElementById('app').innerHTML=`
+<div class="top"><span>Yesterday in AI</span><span>${esc(date)}</span><span>Free</span></div>
+<h1>The Daily Token</h1><div class="tag2">&ldquo;Yesterday in AI, in plain words&rdquo;</div>
+${nav()}
+<div class="cols${rest.length>4?' wide':''}">
+ <section class="big" style="--c:${COL[lead.icon]}"><div class="ic">${spr(lead.icon,14)}</div><span class="tag">${esc(lead.tag)}</span><h2>${esc(lead.h)}</h2><p>${esc(lead.t)}</p>${more(lead)}<div class="why">${esc(lead.w)}</div>${link(lead)}${lv(lead)}</section>
+ <div class="list">${rest.map(s=>`<article class="it" style="--c:${COL[s.icon]}"><div class="ic">${spr(s.icon,5)}</div><div><h3>${esc(s.h)}</h3><p>${esc(s.t)}</p>${more(s)}<div class="why">${esc(s.w)}</div>${link(s)}${lv(s)}</div></article>`).join('')}</div>
+</div>
+<footer>How we check: facts in each item are matched to a quote on its source page before this is published.${D.stories.some(s=>s.level==='unchecked')?' Items marked &ldquo;not verified&rdquo; are posts seen on X that we could not check.':''} Written by AI, so it can still be wrong. Check the link.</footer>`;
+}
+function archive(){document.title='The Daily Token, archive';document.getElementById('app').innerHTML=`<div class="top"><span>Archive</span><span>${D.archive.length} issues</span><span>Free</span></div><h1>The Daily Token</h1><div class="nav"><a href="index.html">Today</a></div><div class="arc">${D.archive.map(a=>`<a href="${esc(a.date)}.html"><b>${esc(fmt(a.date))}</b> ${esc(a.h)}</a>`).join('')}</div>`}
+D.archive?archive():issue();
+// a cached copy (bookmark, home-screen icon) fetches the live page and swaps itself if the data changed
+fetch(location.href,{cache:'no-store'}).then(r=>r.text()).then(t=>{const m=t.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/);if(m&&m[1]!==document.getElementById('data').textContent){document.open();document.write(t);document.close()}}).catch(()=>{});
+</script>
+</body>
+</html>
