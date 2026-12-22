@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-22",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "t": "Anthropic launched two new Claude models. They aim at coding, analysis and design.",
+   "w": "Free plan users now get Sonnet 5.6 by default.",
+   "more": "Opus 5.6 costs the same as Opus 5.5. Sonnet 5.6 is now the default model on the Free plan. Safeguards cover biology, cybersecurity, cryptography and part of AI research. Anthropic says the safeguards may block some valuable work.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Anthropic launched Opus 5.6 and Sonnet 5.6 for coding, analysis and design",
+     "quote": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Opus 5.6 costs the same as Opus 5.5",
+     "quote": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Sonnet 5.6 is the default model on the Free plan",
+     "quote": "We’ve made it the new default model on our Free plan on claude.ai",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Safeguards cover biology, cybersecurity, AI research and cryptography",
+     "quote": "These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Safeguards might block some valuable work",
+     "quote": "we know they might prevent some users from doing valuable work",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SECURITY",
+   "h": "OpenAI releases cyber model for security teams",
+   "t": "OpenAI built GPT-6.2 Cyber to find exploits and patch bugs. Only select customers get it.",
+   "w": "Security teams get stronger tools to find software holes.",
+   "more": "GPT-6.2 Cyber is for select Daybreak Red customers. Those customers also get GPT-6.3 Astra with fewer refusals. On one benchmark, GPT-6.2 Cyber reached code execution in 82.7% of cases.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "GPT-6.2 Cyber finds exploits and patches bugs",
+     "quote": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+     "text": "GPT-6.2 Cyber goes to select Daybreak Red customers",
+     "quote": "For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+     "text": "Daybreak Red customers also get GPT-6.3 Astra with fewer refusals",
+     "quote": "We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals.",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+     "text": "GPT-6.2 Cyber reached code execution in 82.7% of cases",
+     "quote": "GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    }
+   ]
+  },
+  {
+   "icon": "rocket",
+   "tag": "OPENAI",
+   "h": "OpenAI opens early access to GPT-Ada",
+   "t": "OpenAI started a program called Voyager. It lets partners use an unreleased model.",
+   "w": "Early partners get a powerful model first.",
+   "more": "The model is named GPT-Ada. Early partners include AMD, Shopify and Epic Games. OpenAI did not share pricing. OpenAI says physicists used it on decades-old problems.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "OpenAI announced Voyager to give clients access to unreleased models",
+     "quote": "OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models.",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+     "text": "Early partners include AMD, Shopify and Epic Games",
+     "quote": "early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+     "text": "OpenAI did not share pricing",
+     "quote": "OpenAI didn’t share pricing data",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+     "text": "Physicists used GPT-Ada, the first model in Voyager",
+     "quote": "physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+     "text": "Physicists worked on decades-old problems",
+     "quote": "to make progress on problems that physicists have pursued for decades",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    }
+   ]
+  },
+  {
+   "icon": "bag",
+   "tag": "SHOPPING",
+   "h": "Instinct AI agent can now suggest Amazon products",
+   "t": "Amazon let the AI agent Instinct list its products. You still finish buying on Amazon.",
+   "w": "You finish buying in Amazon's own app or site.",
+   "more": "Instinct is the first third-party assistant with an approved Amazon shopping integration. The terms of the deal were not disclosed.",
+   "src": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Instinct can include Amazon listings in recommendations",
+     "quote": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
+     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "text": "Instinct is the first third-party assistant with an approved Amazon integration",
+     "quote": "That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration",
+     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "text": "Instinct sends you to Amazon's app or website to check out",
+     "quote": "with the agent then directing you to Amazon’s app or website to check out securely",
+     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "text": "Instinct hands checkout to Alexa",
+     "quote": "When it’s time to check out, Instinct will shift the conversation over to Alexa.",
+     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+     "text": "Deal terms were not disclosed",
+     "quote": "Terms of Amazon’s deal with Instinct weren’t disclosed",
+     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    }
+   ]
+  }
+ ]
+}
