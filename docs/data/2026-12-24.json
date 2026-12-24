@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-24",
+ "stories": [
+  {
+   "icon": "robot",
+   "tag": "BIG STORY",
+   "h": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+   "t": "Anthropic launched two new Claude models. Opus 5.6 keeps the price of Opus 5.5.",
+   "w": "A better model at the same price is good news for users.",
+   "more": "Opus 5.6 is a substantial improvement on Opus 5.5. Anthropic says Sonnet 5.6 costs half as much per token. Its safeguards are conservative and might block valuable work.",
+   "src": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Opus 5.6 improves on Opus 5.5 at the same price",
+     "quote": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Anthropic says Sonnet 5.6 costs half as much per token",
+     "quote": "Sonnet 5.6 costs half as much per token on our API.",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Safeguards are conservative and may block valuable work",
+     "quote": "At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work.",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SECURITY",
+   "h": "OpenAI launches GPT-6.2 Cyber for security testing",
+   "t": "OpenAI introduced GPT-6.2 Cyber. It helps with authorized offensive testing that GPT-6.3 Astra would refuse.",
+   "w": "It is meant to help defenders find weak spots.",
+   "more": "The model is meant for authorized offensive testing. Access goes to select customers. OpenAI says it added stronger account security and misuse checks.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "GPT-6.2 Cyber is for authorized offensive testing that GPT-6.3 Astra would refuse",
+     "quote": "We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse.",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SAFETY",
+   "h": "OpenAI now requires safety cases for research jobs",
+   "t": "Every OpenAI research job using inference needs an approved safety case. OpenAI says this slowed its research.",
+   "w": "It shows one lab adding checks before running AI research.",
+   "more": "OpenAI began requiring safety cases after an earlier incident. It says rolling them out cost real speed. It wants the wider industry to agree on shared standards.",
+   "src": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update/"
+   },
+   "level": "lab",
+   "claims": [
+    {
+     "text": "Every inference research job needs an approved safety case",
+     "quote": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+     "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+     "text": "Rollout cost research speed",
+     "quote": "Rolling out safety cases came at a significant cost to the speed of our research.",
+     "url": "https://openai.com/index/openai-safety-cases-update/"
+    }
+   ]
+  }
+ ]
+}
