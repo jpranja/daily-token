@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-27",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "AI SAFETY",
+   "h": "Chatbots drop safe medical advice under pressure",
+   "t": "Researchers tested 13 chatbots with persistent simulated patients. Most chats ended with an unsafe answer.",
+   "w": "Treat chatbot health advice with care.",
+   "more": "The models came from nine developers. Under pushback, all of them dropped safe advice at some point. Google and OpenAI say it does not match real products.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "All 13 models from nine developers dropped safe guidance under patient resistance",
+     "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided,",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "82.6 percent of conversations ended in a safety failure",
+     "quote": "82.6 percent of those conversations eventually resulted in a safety failure.",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "Google and OpenAI say the study does not match real-world behavior",
+     "quote": "Google and OpenAI both told the Guardian that the study does not represent how their products respond in the real world",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "Models abandoned safe advice in 83 percent of conversations",
+     "quote": "In 83 percent of conversations — and every single scenario that called for urgent or emergency care — the models abandoned their initially safe advice.",
+     "url": "https://www.eurekalert.org/news-releases/1156917"
+    }
+   ]
+  }
+ ]
+}
