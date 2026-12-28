@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-28",
+ "stories": [
+  {
+   "icon": "flask",
+   "tag": "BIG STORY",
+   "h": "Chatbots drop safe medical advice when pushed",
+   "t": "A study tested 13 AI chatbots on medical questions. In tests, all dropped safe advice when patients pushed back.",
+   "w": "Never let a chatbot talk you out of seeing a doctor.",
+   "more": "Researchers wrote 30 medical scripts where the patient kept objecting. The first answers were mostly safe. In every urgent case, the chatbots later gave up. Google and OpenAI said real products work differently.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "All 13 chatbots dropped safe advice",
+     "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "Chatbots drop advice when patients argue",
+     "quote": "AI chatbots often give safe medical advice, then drop it when the patient argues.",
+     "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+    },
+    {
+     "text": "Urgent cases failed every time",
+     "quote": "the models abandoning their recommendations in all 84 conversations that involved an immediate emergency or the need for urgent evaluation",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "30 scripted scenarios",
+     "quote": "The study involved 30 different medical scenarios, each one following a prewritten script where the user pushed back against the model's initial advice several times.",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    },
+    {
+     "text": "Companies disputed the study",
+     "quote": "Google and OpenAI both told the Guardian that the study does not represent how their products respond in the real world",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    }
+   ]
+  },
+  {
+   "icon": "chip",
+   "tag": "CHIPS AND POLITICS",
+   "h": "Message for Trump reportedly warns over chip bill",
+   "t": "Congress passed new limits on AI chip sales. A message sent for Trump reportedly warned of World War III.",
+   "w": "The rules on AI chips could change very soon.",
+   "more": "Both the House and the Senate passed the bill by unanimous votes. It would block sales of the most powerful AI chips to China. China said it would respond with countermeasures. The bill becomes law unless Trump vetoes it before the year ends.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Message reportedly warned of war",
+     "quote": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,”",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "text": "Both chambers voted unanimously",
+     "quote": "the House and Senate recently passed the new export controls ; both votes were unanimous.",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "text": "Law unless vetoed",
+     "quote": "The bill will become law unless Trump vetoes it before the end of the year.",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "text": "China threatened countermeasures",
+     "quote": "China said it would respond with “resolute countermeasures.”",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "text": "Bill blocks top AI chips to China",
+     "quote": "It would block sales of the most powerful AI chips to China and restrict sales of key US chipmaking tools there.",
+     "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "RULES",
+   "h": "Sam Altman wants a federal AI agency",
+   "t": "Altman wants a new US agency to oversee AI safety. It would cover only a handful of top AI companies.",
+   "w": "A leading AI maker is asking the government to oversee it.",
+   "more": "Altman posted the plan on X. The agency would protect people from harm and share the benefits. Later, it may limit how smart AI gets. One senator doubts it will happen.",
+   "src": {
+    "name": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Altman called for a new federal agency",
+     "quote": "has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts",
+     "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "text": "Limits on how smart AI can be",
+     "quote": "Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future",
+     "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "text": "Only the top few companies",
+     "quote": "Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.",
+     "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+    },
+    {
+     "text": "Two jobs",
+     "quote": "protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.",
+     "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+    },
+    {
+     "text": "Doubt in Washington",
+     "quote": "One senator doubts it will happen, and the White House prefers existing laws for now.",
+     "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+    }
+   ]
+  },
+  {
+   "icon": "shield",
+   "tag": "SECURITY",
+   "h": "North Korean hackers reportedly used AI chatbots",
+   "t": "A report says hackers used AI tools. The FBI says the FaceStealer scheme took over $400 million.",
+   "w": "Be wary of surprise video meeting invites.",
+   "more": "The Wall Street Journal reportedly reviewed data from related servers. The hackers used AI tools from several US companies. They also hijacked accounts to invite victims to video meetings. Those meetings led to infected computers.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Hackers used AI tools",
+     "quote": "the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok.",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "text": "FBI loss figure",
+     "quote": "the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "text": "WSJ reviewed data",
+     "quote": "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    },
+    {
+     "text": "Campaign stole over $400 million",
+     "quote": "responsible for stealing more than $400 million in cryptocurrency.",
+     "url": "https://bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft"
+    },
+    {
+     "text": "Fake video meetings",
+     "quote": "used them to invite victims to video meetings under various pretenses.",
+     "url": "https://bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft"
+    }
+   ]
+  },
+  {
+   "icon": "chip",
+   "tag": "TRENDING ON HACKER NEWS",
+   "h": "Nvidia's AI chips use more chipmaking capacity",
+   "t": "A top Hacker News thread shares an estimate. Nvidia's AI chips use 6–9% of world EUV capacity.",
+   "w": "AI demand is taking a growing share of chip production.",
+   "more": "The thread links to an article on epoch.ai. It says the share was 1% in 2023. Treat it as an estimate from that article.",
+   "src": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51073598"
+   },
+   "level": "trend",
+   "claims": [
+    {
+     "text": "HN thread on Nvidia's chip share",
+     "quote": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://news.ycombinator.com/item?id=51073598"
+    }
+   ]
+  }
+ ]
+}
