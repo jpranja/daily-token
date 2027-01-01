@@ -1,0 +1,70 @@
+{
+ "date": "2027-01-01",
+ "stories": [
+  {
+   "icon": "shield",
+   "tag": "BIG STORY",
+   "h": "Recording of Meta AI chief's private talk surfaces",
+   "t": "A recording of Meta's AI chief speaking privately has surfaced. He apologized for his language and said the excerpts lacked context.",
+   "w": "It shows how AI leaders' private words can become public.",
+   "more": "The New York Times obtained the recording, TechCrunch says. Alexandr Wang is Meta's chief AI officer. He apologized for his language. He also said the excerpts were taken out of context.",
+   "src": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Alexandr Wang, Meta's chief AI officer, spoke privately, and the New York Times obtained a recording",
+     "quote": "\"Maybe the world just looks like Norway or something,\" he said, according to a recording the Times obtained.",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+     "text": "Wang apologized on X for his language",
+     "quote": "It was totally dumb and wrong and that’s on me.",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+     "text": "The article says people will need new ways to stay relevant in a society dominated by AI",
+     "quote": "The people of the world, he added, will need new ways of making themselves relevant in a society dominated by AI.",
+     "url": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+    },
+    {
+     "text": "Wang said the excerpts were taken out of context",
+     "quote": "These excerpts are clearly taken out of context.",
+     "url": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"
+    }
+   ]
+  },
+  {
+   "icon": "rocket",
+   "tag": "AI MODELS",
+   "h": "Musk opens limited beta of Grok 5",
+   "t": "Elon Musk opened a small beta of Grok 5. Only some users can try it.",
+   "w": "The claimed Tesla and SpaceX test wins lack independent proof.",
+   "more": "The Tesla and SpaceX test scores come from Musk's own companies. They are internal to those firms. No general release date is set.",
+   "src": {
+    "name": "TMCnet Insight",
+    "url": "https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba"
+   },
+   "level": "press",
+   "claims": [
+    {
+     "text": "Elon Musk opened a limited beta of Grok 5 with no independent evidence",
+     "quote": "The limited beta consequently offers no independent evidence that Musk has achieved his earlier objective.",
+     "url": "https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba"
+    },
+    {
+     "text": "No general release date has been announced",
+     "quote": "Musk has not announced a general release date or pricing for Grok 5.",
+     "url": "https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba"
+    },
+    {
+     "text": "The test scores are internal to SpaceX and Tesla",
+     "quote": "The TeslaBench and rocket GNC benchmarks are internal to SpaceX and Tesla.",
+     "url": "https://www.basenor.com/blogs/news/musk-opens-grok-5-beta-to-select-users-after-tesla-spacex-benchmarks"
+    }
+   ]
+  }
+ ]
+}
